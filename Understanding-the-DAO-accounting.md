@@ -43,7 +43,7 @@ The ether inside the DAO can reside in the main contract or in some child contra
 
 ### Managed accounts
 
-A managed account is a different contract than the main DAO contract but controlled absolutely from the main DAO contract. That means that only the DAO contract can payOut money from a managedAccount.
+A managed account is a different contract than the main DAO contract but is controlled absolutely from the main DAO contract. That means that only the DAO contract can pay money out from a managedAccount.
 
 ### The DAO main account (0xbb9bc244d798123fde783fcc1c72d3bb8c189413 )
 
