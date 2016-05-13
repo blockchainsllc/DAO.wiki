@@ -94,21 +94,21 @@ The split DAOs will do exactly the same when there is some money in their direct
 
 During the Creation phase, all the Ether will go to the main DAO account and to the Extra Balance. 
 
-Concretely, in the phase of rate 1 (before two weeks prior to the Creation phase ends), the Ether will go entirely to the main DAO account. 
+More precisely, in the phase of rate 1 (before two weeks prior to the Creation phase ends), the Ether will go entirely to the main DAO account. 
 
-When the rate increases to more than 1, the extra money because of the increase of the DAO token price, is stored in the extraBalance.
+When the rate increases to more than 1, the extra money, due to the increase of the DAO token price, is stored in the Extra Balance account.
 
-The money in the extraBalance will stay there until at least the same amount of money in the extraBalance is invested in regular proposals.
+The money in the Extra Balance will stay there until at least the same amount of money has been invested in regular proposals.
 
 ### Proposal execution (invest)
 
 When a proposal is approved, the amount of money approved is sent from the DAO to the recipient of the proposal. 
 
-As a side note, I would like to remember here that it is possible to send the approved amount to a regular account or to a contract. In the last case, the proposal can specify with which methods and with which parameters the DAO contract will call if the proposal is approved.
+As a side note, I would like to remind the reader here that it is possible to send the approved amount to a regular account or to a contract. In the last case, the proposal can specify which function and with which parameters the DAO contract will end up calling if the proposal is approved.
 
-When a proposal is executed, all the DAO token holders will receive the rewardToken holders. 1RT is equivalent to 1Ξ invested. 
+When a proposal is executed, the DAO will generate reward tokens. 1RT is equivalent to 1 Wei invested. 
 
-For example if Alice owns 10% of the DAO Tokens and 150Ξ are Invested in a proposal, the DAO will generate 150RT of which 15 belongs to Alice.
+For example if Alice owns 10% of the DAO Tokens and 150Ξ are Invested in a proposal, the DAO will generate 150 * 10^18 RT of which 15 * 10 ^ 18 belongs to Alice.
 
 ### Receive rewards (Return of investment)
 
