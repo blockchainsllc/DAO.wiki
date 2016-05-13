@@ -128,11 +128,11 @@ The ether can be sent directly to the DAO account of the calling DAO or to the `
 
 ### Pay dividends process
 
-Finally, when some day the DAO wants to distribute dividends to their DAO token holders, the DAO will approve a proposal to send the total amount that wants to be distributed into the rewardAccount.
+Finally, when some day the DAO wants to distribute dividends to their DAO token holders, the DAO will approve a proposal to send the total amount that it wants to be distributed into the Reward Account.
 
-Once the Ether in this account, the DAO token Holders can call the getMyReward() method to get the portion of ether that belongs to each tokenHolder according to the DAO tokens that each one holds. 
+Once the Ether is in this account, the DAO token Holders can call the [`getMyReward()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L285) method to get the portion of ether that belongs to each Token Holder according to the DAO tokens that they hold.
 
-## Example of how the evolution of a DAO
+## Example of the DAO's evolution
 
 ### STEP 0: Fueling
 
@@ -147,25 +147,25 @@ If the DAO is not fueled, Each tokenHolder recovers the exact money they invest.
 
 ### STEP 1: A Proposal is approved.
 
-The proposal approved is to send 30Ξ to company S to manufacture an ethereum lamp. This lamps will send 1Ξ to the DAOrewardAccount when the end user turn on the lamp the first time.
+The proposal approved is to send 30Ξ to company S to manufacture an ethereum lamp. This lamp will send 1Ξ to the `DAOrewardAccount` when the end user turns the lamp on for the first time.
 
-Ethers Distribution:
+Ether Distribution:
 
-Method: **executeProposal()**
+Method: [`executeProposal()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L5050
 
 ![](https://cdn-images-1.medium.com/max/800/1*q8jXlXWsCqL1HCMuI3wpmQ.png)
 
-### STEP 2: 10 Lamps are sold and the Reward is sent to the DAOrewardAccount
+### STEP 2: 10 Lamps are sold, used and the Reward is sent to the `DAOrewardAccount`
 
 ![](https://cdn-images-1.medium.com/max/800/1*n8ZNtnutcRPpRgs7sCcBZw.png)
 
 (*) **a**/**b** in the account means:
 **a** -> ethers in the account actually
-**b** -> total ethers sent to this account in its history.
+**b** -> total ether sent to this account in its history.
 
-### STEP 3: A proposal is approved to move the DAOreward account to the DAO Balance
+### STEP 3: A proposal is approved to move the balance of DAOreward account to the DAO.
 
-Method: **retrieveDAOreward(false)**
+Method: [`retrieveDAOreward(false)`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L689)
 
 ![](https://cdn-images-1.medium.com/max/800/1*gbNkhNUYeqBAkjESmSAWuA.png)
 
