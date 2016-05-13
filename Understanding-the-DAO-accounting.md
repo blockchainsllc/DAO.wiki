@@ -116,15 +116,15 @@ When the result of a proposal pays back to the DAO, it should do it by sending E
 
 When an ethereum computer is installed as a node of the Universal Sharing Network, an amount of ether (DAO%) will be returned to the DAO via the DAOrewardAccount as can be seen [here](https://github.com/slockit/DAO/blob/f45489b96760790ba2cbde35410cdf207f9afc62/SampleOffer.sol#L119)
 
-Ether in this account belongs to the reward Token Holders. That is the Main DAO and all split DAO’s in the history.
+Ether in this account belongs to the reward Token Holders. That is the Main DAO and all DAOs that split directly from it.
 
-### Distribute return of investment
+### Distributing return of investment
 
-Ether in DAOrewardAccount will be sent to the main DAO and to all the child splitDAO’s. Each one in proportion to the rewardTokens that hold. 
+Ether in DAOrewardAccount can be sent to the main DAO and to all the directly split childDAO’s. Each one in proportion to the rewardTokens that corresponds to it. 
 
-This is done by a proposal in each DAO (including the main DAO) The proposal says to execute the main DAO method **retrieveDAOReward()**.
+This is done by a proposal in each DAO (including the main DAO) The proposal says to execute the main DAO method [`retrieveDAOReward()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L281).
 
-The ether can be send directly to the main DAO account of the calling DAO or to the rewardAccount if they approve to distribute the rewards to their DAO token holders.
+The ether can be sent directly to the DAO account of the calling DAO or to the `rewardAccount` if they prefer to distribute the rewards to their DAO token holders.
 
 ### Pay dividends process
 
