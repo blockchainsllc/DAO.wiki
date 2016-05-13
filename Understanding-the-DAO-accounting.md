@@ -16,7 +16,7 @@ DAO tokens ( Ð ) represents the ownership of the DAO. If you have Ð then you a
 
 The ownership percentage is calculated as:
 
-![](https://cdn-images-1.medium.com/max/800/1*RcPTmf3-lxxNF5KohbgXZQ.gif)
+![](https://cdn-images-1.medium.com/max/800/1*XhkHa82bqOTjqXf166Wwuw.gif)
 
 Where **totalSupply** is the total number of DAO tokens that exist. The totalSupply is fixed after the Creation phase, and only decreases as a result of splits. The act of splitting burns DAO tokens. 
 
@@ -32,8 +32,7 @@ What’s important to understand here is that the DAO never just spends money, i
 
 What’s interesting here is that when somebody splits, they still keep the rewardTokens accumulated until the split. They do not lose the ownership of the investment! Of course, after the split, They will not receive any more reward tokens in the following DAO investments but they have the rights to receive the return of the investment proportionally to their accumulated rewardsTokens until the split.  
 
-
-![](https://cdn-images-1.medium.com/max/800/1*Ayu1XUWw3Te_QpnV1sy4wg.gif)
+![](https://cdn-images-1.medium.com/max/800/1*3XlKEYnID1D7cOhqwkq9NQ.gif)
 
 Here **totalRewardToken** is the total investment made by the DAO in its history. This number increases on each investment but never decreases.
 
