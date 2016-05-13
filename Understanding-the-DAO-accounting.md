@@ -22,7 +22,7 @@ Where **totalSupply** is the total number of DAO tokens that exist. The totalSup
 
 ### Reward Tokens (RT)
 
-Every time that a proposal is executed and some money gets out of the DAO all the DTH (Dao Token Holders) receive reward tokens. These reward tokens represent their ownership of the investment made by the DAO.
+Every time that a proposal is executed and some money gets out of the DAO reward tokens are generated in that DAO. These reward tokens represent the amount of the investment made by the DAO.
 
 For each Wei that gets out of the DAO, 1RT is generated. The RT are owned by the entire DAO.
 
