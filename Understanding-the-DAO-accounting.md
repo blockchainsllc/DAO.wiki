@@ -6,7 +6,7 @@ Author: Jordi Baylina
 
 ## Introduction
 
-I wrote this guide after spending lots of hours trying to understand the DAO accounting system. Hope that this guide helps any one that’s studying the DAO contract at [https://github.com/slockit/DAO](https://github.com/slockit/DAO) or simply wants to deep in how the accounting is carried inside the DAO contract.
+I wrote this guide after spending lots of hours trying to understand the DAO accounting system. Hope that this guide helps anyone that’s studying the DAO contract at [https://github.com/slockit/DAO](https://github.com/slockit/DAO) or simply wants a deeper understanding of how the accounting is carried inside the DAO contract.
 
 ## Token types in the DAO
 
