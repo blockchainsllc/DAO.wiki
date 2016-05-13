@@ -171,71 +171,71 @@ Method: [`retrieveDAOreward(false)`](https://github.com/slockit/DAO/blob/v1.0/DA
 
 ### STEP 4: A proposal is approved to distribute 10Ξ to the TokenHoders 
 
-Method: **executeProposal**()
+Method: `executeProposal()`
 
 ![](https://cdn-images-1.medium.com/max/800/1*j4YwN4crtJPbze7JBUchow.png)
 
 ### STEP 5: Dave gets his rewards 
 
-Method: **transfer**()
+Method: [`getMyReward()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L285)
 
 ![](https://cdn-images-1.medium.com/max/800/1*XRRzsMnEl4mLZkB9Z4OIKA.png)
 
 ### STEP 6: Dave transfers 10Ð to Charlie 
 
-Method: **getMyReward**()
+Method: [`transfer()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L729)
 
 ![](https://cdn-images-1.medium.com/max/800/1*cBJbWlSV171NYKaPtydT9A.png)
 
 ### STEP 7: 10 more lamps are sold. 
 
-Method: **getMyReward**()
+Method: `getMyReward()`
 
 ![](https://cdn-images-1.medium.com/max/800/1*vtshkGdztDysf6vn1J58cA.png)
 
 ### STEP 8: Alice split Method: splitDAO()
 
-Method: **splitDAO**()
+Method: [`splitDAO()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L251)
 
 ![](https://cdn-images-1.medium.com/max/800/1*kcUWX7WSwv7fpDvk4QfZoQ.png)
 
-During the split happen all this thigs.
+During the split the following things happen:
 
-1. Alice gets all penndig rewards (1Ξ)
+1. Alice gets all pending rewards (1Ξ)
 2. A new DAO is created: DAOAl
 3. The 30 RewardTokens generated until now are divided 3 to DAOAl and 27 to the old DAO.
 4. DAOreward paid is also split. 10 -> 9 and 1.
-5. Alice DAO tokens are burned.
+5. Alice's DAO tokens are burned.
 
 ### STEP 9: 10 more lamps are sold 
 
-Method: **splitDAO**()
+Method: `splitDAO()`
 
 ![](https://cdn-images-1.medium.com/max/800/1*0tG53xNVv3CYqL4hvChcGA.png)
 
-### STEP 10: 10 DAOAl get his rewards (DAO all still owns reward tokens) 
+### STEP 10: 10 DAOAl gets its rewards (DAO all still owns reward tokens) 
 
-Method: **retrieveDAOreward**()
+Method: `retrieveDAOreward()`
 
 ![](https://cdn-images-1.medium.com/max/800/1*soz5X-G3uOuBu4xDiCAKKQ.png)
 
 The DAOAl main account will increase by 2Ξ more.
 
-### STEP 11: DAO approves to send his DAOrewards to the reward account. 
+### STEP 11: DAO approves to send its DAO rewards to the reward account. 
 
-Method: **retrieveDAOreward**(true)
+Method: `retrieveDAOreward(true)`
 
 ![](https://cdn-images-1.medium.com/max/800/1*MQtuDt7tQtOx6pmbDiJ9_A.png)
 
 ### STEP 12: Bob gets his rewards 
 
-Method: **retrieveDAOreward**(true)
+Method: `retrieveDAOreward(true)`
 
 ![](https://cdn-images-1.medium.com/max/800/1*bgvNfBZDAgavr82o4uNPng.png)
 
-### STEP 13: A new investment is approved for an Ethereum router of 40Ξ to company T 2Ξ will be sent to the DAOrewardAcc when each router is sold. 
+### STEP 13: A new investment is approved for an Ethereum router of 40Ξ to company T. 2Ξ will be sent to the `DAOrewardAccount` when each router is sold. 
 
-Method: **executeProposal**(true)
+Method: `executeProposal()`
 
 ![](https://cdn-images-1.medium.com/max/800/1*CbEE5FDp-ZPjE_bsjmLTmg.png)
 
