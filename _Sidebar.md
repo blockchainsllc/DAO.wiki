@@ -3,6 +3,7 @@
 - [Watch the DAO in Mist](Watching-the-DAO-contract-in-Mist)
 - [DAO v1.0 Verification and JSON](The-DAO-v1.0-Code)
 - [DAO Deployment](How-To-Deploy-A-DAO)
+- [The DAO Accounting](Understanding-the-DAO-accounting)
 - [Proposal Creation](How-to-create-a-proposal)
 - [Token Creation and Transfer](How-to-create-and-transfer-tokens)
 - [DAO Splits](How-to-split-the-DAO)
