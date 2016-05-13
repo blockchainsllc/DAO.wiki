@@ -141,7 +141,7 @@ Once the Ether is in this account, the DAO token Holders can call the [`getMyRew
 * Charlie buys 30 Tokens at 1.2Ξ/100Ð (36Ξ)
 * Dave buys 40 Tokens at 1.5Ξ/100Ð (60Ξ)
 
-![](https://cdn-images-1.medium.com/max/800/1*2I7fA9fWPODefgwIAbRXgw.png)
+![](https://cdn-images-1.medium.com/max/800/1*leGSti6Vlnc3fdruPH0w4g.png)
 
 If the DAO is not fueled, Each tokenHolder recovers the exact money they invest.
 
@@ -153,11 +153,11 @@ Ether Distribution:
 
 Method: [`executeProposal()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L5050
 
-![](https://cdn-images-1.medium.com/max/800/1*q8jXlXWsCqL1HCMuI3wpmQ.png)
+![](https://cdn-images-1.medium.com/max/800/1*iWyEPcrgbRT-UBzn6BiLVQ.png)
 
 ### STEP 2: 10 Lamps are sold, used and the Reward is sent to the `DAOrewardAccount`
 
-![](https://cdn-images-1.medium.com/max/800/1*n8ZNtnutcRPpRgs7sCcBZw.png)
+![](https://cdn-images-1.medium.com/max/800/1*pydypek7I8huID33R3lG-A.png)
 
 (*) **a**/**b** in the account means:
 **a** -> ethers in the account actually
@@ -167,37 +167,37 @@ Method: [`executeProposal()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L
 
 Method: [`retrieveDAOreward(false)`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L689)
 
-![](https://cdn-images-1.medium.com/max/800/1*gbNkhNUYeqBAkjESmSAWuA.png)
+![](https://cdn-images-1.medium.com/max/800/1*4COwwGNN2JH-5wo0wdKvZg.png)
 
 ### STEP 4: A proposal is approved to distribute 10Ξ to the TokenHoders 
 
 Method: `executeProposal()`
 
-![](https://cdn-images-1.medium.com/max/800/1*j4YwN4crtJPbze7JBUchow.png)
+![](https://cdn-images-1.medium.com/max/800/1*IYzLnKXSEZ1y0SGSh3va8Q.png)
 
 ### STEP 5: Dave gets his rewards 
 
 Method: [`getMyReward()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L285)
 
-![](https://cdn-images-1.medium.com/max/800/1*XRRzsMnEl4mLZkB9Z4OIKA.png)
+![](https://cdn-images-1.medium.com/max/800/1*nIH5UW-Z3ob9EJRvPXauvg.png)
 
 ### STEP 6: Dave transfers 10Ð to Charlie 
 
 Method: [`transfer()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L729)
 
-![](https://cdn-images-1.medium.com/max/800/1*cBJbWlSV171NYKaPtydT9A.png)
+![](https://cdn-images-1.medium.com/max/800/1*hLuaK__vcdRzhbxUxDAT1g.png)
 
 ### STEP 7: 10 more lamps are sold. 
 
 Method: `getMyReward()`
 
-![](https://cdn-images-1.medium.com/max/800/1*vtshkGdztDysf6vn1J58cA.png)
+![](https://cdn-images-1.medium.com/max/800/1*KfQjov1V39uRIcuKYCfIWA.png)
 
 ### STEP 8: Alice split Method: splitDAO()
 
 Method: [`splitDAO()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L251)
 
-![](https://cdn-images-1.medium.com/max/800/1*kcUWX7WSwv7fpDvk4QfZoQ.png)
+![](https://cdn-images-1.medium.com/max/800/1*cbd8tdxgX-lrnhrC8WMaeA.png)
 
 During the split the following things happen:
 
@@ -211,13 +211,13 @@ During the split the following things happen:
 
 Method: `splitDAO()`
 
-![](https://cdn-images-1.medium.com/max/800/1*0tG53xNVv3CYqL4hvChcGA.png)
+![](https://cdn-images-1.medium.com/max/800/1*9g3-zN38cjYdtfi-AmuWPg.png)
 
 ### STEP 10: 10 DAOAl gets its rewards (DAO all still owns reward tokens) 
 
 Method: `retrieveDAOreward()`
 
-![](https://cdn-images-1.medium.com/max/800/1*soz5X-G3uOuBu4xDiCAKKQ.png)
+![](https://cdn-images-1.medium.com/max/800/1*mj-j0T0M8GBJQp1Qv-CqzA.png)
 
 The DAOAl main account will increase by 2Ξ more.
 
@@ -225,24 +225,32 @@ The DAOAl main account will increase by 2Ξ more.
 
 Method: `retrieveDAOreward(true)`
 
-![](https://cdn-images-1.medium.com/max/800/1*MQtuDt7tQtOx6pmbDiJ9_A.png)
+![](https://cdn-images-1.medium.com/max/800/1*CoEFjxVzYgwUdRUuh7Oe7A.png)
 
 ### STEP 12: Bob gets his rewards 
 
 Method: `retrieveDAOreward(true)`
 
-![](https://cdn-images-1.medium.com/max/800/1*bgvNfBZDAgavr82o4uNPng.png)
+![](https://cdn-images-1.medium.com/max/800/1*ooRkgyzFJKmCYiiDdwGR_g.png)
 
 ### STEP 13: A new investment is approved for an Ethereum router of 40Ξ to company T. 2Ξ will be sent to the `DAOrewardAccount` when each router is sold. 
 
 Method: `executeProposal()`
 
-![](https://cdn-images-1.medium.com/max/800/1*CbEE5FDp-ZPjE_bsjmLTmg.png)
+![](https://cdn-images-1.medium.com/max/800/1*sISYnOeCcCQ6Sil1oat3bg.png)
 
 ### STEP 14: 20 Routers are sold
 
-![](https://cdn-images-1.medium.com/max/800/1*ROVMeVEZbu1ZqIlPU93y6A.png)
+![](https://cdn-images-1.medium.com/max/800/1*YsnMc6UPM8eefIl_hZ2HTw.png)
+
+### STEP 15: DAOAl gets its rewards (DAOAl still owns reward tokens)
+
+![](https://cdn-images-1.medium.com/max/800/1*-ek0uteKNtkljrI83ZUE1A.png)
 
 In this case, DAOAl will not receive nothing because It already received 3Ξ that is exactly 70*(3/(67+3))
 
-![](https://cdn-images-1.medium.com/max/800/1*445QZe1Dh8Ya_Jmam7amDw.png)
+### STEP 16: 10 DAO aprobe to send his DAOrewards to the main DAO account. Method: retrieveDAOreward(true)
+
+Method: retrieveDAOreward(false)
+
+![](https://cdn-images-1.medium.com/max/800/1*xLZG1mIFiAxhL_DVDF4M1Q.png)
