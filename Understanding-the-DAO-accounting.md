@@ -112,9 +112,9 @@ For example if Alice owns 10% of the DAO Tokens and 150Ξ are Invested in a prop
 
 ### Receive rewards (Return of investment)
 
-When an investment pays the DAO, it should do it in the DAOrewardAccount. The most typical example is the DAO% of the Ethereum computer. 
+When the result of a proposal pays back to the DAO, it should do it by sending Ether to the `DAOrewardAccount`. The most typical example is the DAO% of the each transaction occuring in the Universal Sharing Network as proposed by slock.it. 
 
-When an ethereum computer is installed, an amount of ether (DAO%) will be returned to the DAO via the DAOrewardAccount.
+When an ethereum computer is installed as a node of the Universal Sharing Network, an amount of ether (DAO%) will be returned to the DAO via the DAOrewardAccount as can be seen [here](https://github.com/slockit/DAO/blob/f45489b96760790ba2cbde35410cdf207f9afc62/SampleOffer.sol#L119)
 
 Ether in this account belongs to the reward Token Holders. That is the Main DAO and all split DAO’s in the history.
 
