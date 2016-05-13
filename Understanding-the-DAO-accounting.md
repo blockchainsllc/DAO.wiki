@@ -22,20 +22,20 @@ Where **totalSupply** is the total number of DAO tokens that exist. The totalSup
 
 ### Reward Tokens (RT)
 
-Every time that a proposal is executed and some money gets out of the DAO all the DTH (Dao Token Holders) receive reward tokens. Theses reward tokens represent the ownership of the investment made by the DAO
+Every time that a proposal is executed and some money gets out of the DAO all the DTH (Dao Token Holders) receive reward tokens. These reward tokens represent their ownership of the investment made by the DAO.
 
-For each Ether that gets out of the DAO, 1RT is generated. The ownership of this RT is the whole DAO.
+For each Wei that gets out of the DAO, 1RT is generated. The RT are owned by the entire DAO.
 
-For example if a DAO invest 140Ξ in a proposal, the DAO will generate and hold 140RT. If Alice owns 10% of the DAO tokens, we can say that Alice owns 14RT implicitly. As the DAO Tokens are backed by RT and Ξ that are held by the DAO.
+For example if a DAO invest 140Ξ in a proposal, the DAO will generate and hold 140*10^18RT. If Alice owns 10% of the DAO tokens, we can say that Alice owns 14 * 10^18 RT implicitly. As the DAO Tokens are backed by RT and Ξ that are held by the DAO.
 
-What’s important to understand here is that the DAO never just spends money, it only supports projects. The ownership of all the returns the projects provide is determined by the reward token holders.
+What’s important to understand here is that the DAO never just spends money, it only supports projects. The ownership of all the returns the projects provide is determined by the reward tokens it holds.
 
 What’s interesting here is that when somebody splits, they still keep the rewardTokens accumulated until the split. They do not lose the ownership of the investment! Of course, after the split, They will not receive any more reward tokens in the following DAO investments but they have the rights to receive the return of the investment proportionally to their accumulated rewardsTokens until the split.  
 
 
 ![](https://cdn-images-1.medium.com/max/800/1*Ayu1XUWw3Te_QpnV1sy4wg.gif)
 
-Here **totalRewardToken **is the total investment made by the DAO in its history. This number increases on each investment but never decreases.
+Here **totalRewardToken** is the total investment made by the DAO in its history. This number increases on each investment but never decreases.
 
 ## Accounts in the DAO
 
