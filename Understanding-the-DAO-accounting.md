@@ -53,19 +53,19 @@ The ownership of the money in this account is determined by DAO tokens. The rati
 
 ### The Extra Balance account (0x807640a13483f8ac783c557fcdf27be11ea4ac7a)
 
-During the Creation phase, the price of the DAO Token is not the same. At the beginning of the process, 100Ð cost 1Ξ. But at the end to the process 100Ð costs 1.5Ξ.
+During the Creation phase, the price of the DAO Token is not static. At the beginning of the process, 100Ð cost 1Ξ. But at the end of the process 100Ð costs 1.5Ξ.
 
 ![](https://cdn-images-1.medium.com/max/1600/0*Ucl1ptLiBmGOVjmA.)
 
-There is a simple attack that consists of buying tokens at price 1 and then split immediately after the creation process ends. In this case, the attacker would get more than 1Ξ for each Ξ invested if there are people buying Ð at more than 1Ξ/100Ð.
+There is a simple attack that consists of buying tokens at price 1 and then splittin immediately after the creation process ends. In this case, the attacker would get more than 1Ξ for each Ξ invested if there are people buying Ð at more than 1Ξ/100Ð.
 
-To solve that, developers created the extraBalance account. This account stores the extra money that the DAO gets in the final phases above 1Ξ/100Ð.
+To solve that, developers created the `extraBalance` account. This account stores the extra money that the DAO gets in the final phases above 1Ξ/100Ð.
 
-For example, if you buy 100Ð for 1.5Ξ just before the Creation phase ends, then there will be 1Ξ that will go to the main DAO account and 0.5Ξ that will go to the extraBalance account.
+For example, if you buy 100Ð for 1.5Ξ just before the Creation phase ends, then there will be 1Ξ that will go to the main DAO account and 0.5Ξ that will go to the Extra Balance account.
 
-In this case, all the splits that go immediately after the Creation phase closes will get exactly 1Ξ/100Ð regardless what he Paid for each Ð.
+In this case, all the DTH who split immediately after the Creation phase closes will get exactly 1Ξ/100Ð regardless what they may have paid for each Ð.
 
-The ether in the extraBalance account will go to the main DAO account when a proposal is approved and at least the same amount of ether that the extraBalance account has been sent to regular proposals. 
+The ether in the Extra Balance account can go to the main DAO when the DAO has spent as much ether as the Extra Balance account has. That happens by making a proposal to call the `payOut()` function of the Extra Balance account with the DAO itself as the beneficiary.
 
 ### The rewardAccount ( 0xd2e16a20dd7b1ae54fb0312209784478d069c7b0 )
 
