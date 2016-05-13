@@ -242,3 +242,7 @@ Method: `executeProposal()`
 ### STEP 14: 20 Routers are sold
 
 ![](https://cdn-images-1.medium.com/max/800/1*ROVMeVEZbu1ZqIlPU93y6A.png)
+
+In this case, DAOAl will not receive nothing because It already received 3Ξ that is exactly 70*(3/(67+3))
+
+![](https://cdn-images-1.medium.com/max/800/1*445QZe1Dh8Ya_Jmam7amDw.png)
