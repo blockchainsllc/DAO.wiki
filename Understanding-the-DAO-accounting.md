@@ -43,15 +43,15 @@ The ether inside the DAO can reside in the main contract or in some child contra
 
 ### Managed accounts
 
-A managed account is a different contract than the main DAO contract but is controlled absolutely from the main DAO contract. That means that only the DAO contract can pay money out from a managedAccount.
+A managed account is a different contract than the main DAO contract but is controlled absolutely from the main DAO contract. That means that only the DAO contract can pay money out from a Managed Account.
 
-### The DAO main account (0xbb9bc244d798123fde783fcc1c72d3bb8c189413 )
+### The DAO Main Account (0xbb9bc244d798123fde783fcc1c72d3bb8c189413 )
 
 Like any other contract, the DAO contract can hold ether by itself. This is the default place where ether resides.
 
-The ownership of the money in this account is determined by DAO tokens . Each one with the proportion of their tokens.
+The ownership of the money in this account is determined by DAO tokens. The ratio of a DTH tokens to the token total supply essentially shows the percentage of the total Ether that a given DTH owns.
 
-### The extraBalance (0x807640a13483f8ac783c557fcdf27be11ea4ac7a)
+### The Extra Balance account (0x807640a13483f8ac783c557fcdf27be11ea4ac7a)
 
 During the Creation phase, the price of the DAO Token is not the same. At the beginning of the process, 100Ð cost 1Ξ. But at the end to the process 100Ð costs 1.5Ξ.
 
