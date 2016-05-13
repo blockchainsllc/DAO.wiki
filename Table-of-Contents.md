@@ -33,6 +33,7 @@
     1. [Deploying a DAO (for non-developers)](How-To-Deploy-A-DAO-[non-devs]) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
     1. [Splitting the DAO](How-to-split-the-DAO) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
     1. [Voting and executing a proposal](How-to-vote-and-execute-a-proposal) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
+    1. [Understanding the DAO accounting](https://github.com/slockit/DAO/wiki/Understanding-the-DAO-accounting)
 2. [daohub.org](daohub.org) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
 3. [How to invest](how-to-invest) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
 4. [When to invest](when-to-invest) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
