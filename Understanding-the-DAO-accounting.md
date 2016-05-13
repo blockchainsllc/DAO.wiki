@@ -76,15 +76,15 @@ Once the Ether is in this account, the tokenHolders can take the Ether that corr
 
 ### The DAOrewardAccount (0x17cd41543a3c3c77d5e372704c9577df09eea003)
 
-The DAO will invest in some proposals. Those investments, directly or indirectly should return the investment to the DAO. For example, the DAO% will be send to this account.
+The DAO will invest in some proposals. The fruit of those proposals should directly or indirectly return an investment to the DAO. The way to do this is by sending ether to this account.
 
-The owner of the Ether in this account belongs to any body that pay the investments, and that is not only the current DAO token holders, They are also all the child DAO’s that split some day and holds reward tokens. 
+The Ether in this account belongs to anybody that has paid for the proposals in the first place. That is not only the current DAO token holders, but it is also the child DAOs that split out of the original DAO.
 
-So, the ether on this account should be distributed according the RewardTokens that the DAO and each child DAO holds.
+So, the ether on this account is distributed according to the RewardTokens that correspong to the DAO and each direct child DAO.
 
-When there is some Ether in this account, the DAO will probably approve a proposal to takes all the Ether that belongs to it and transfer it to the main DAO account. (It can also opt to transfer the Ether directly to the rewards account).
+When there is some Ether in this account, the DAO will need to approve a proposal to take all the Ether that belongs to it and transfer it to the main DAO account. It can also opt to transfer the Ether directly to the rewards account so that it can be claimed by the DAO Token holders.
 
-The split DAOs will do exactly the same when there is some money in his parent DAO DAOrewardAccount that belongs to it because of rewardTokens of the parent DAO before the split.
+The split DAOs will do exactly the same when there is some money in their direct parent DAO `DAOrewardsAccount`. They can claim their portion of it since the direct parent DAO remembers the percentage of reward tokens that correspond to each direct child DAO.
 
 ## Flux of the Money
 
