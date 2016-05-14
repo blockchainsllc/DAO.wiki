@@ -189,8 +189,6 @@ Method: [`transfer()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L729)
 
 ### STEP 7: 10 more lamps are sold. 
 
-Method: `getMyReward()`
-
 ![](https://cdn-images-1.medium.com/max/800/1*KfQjov1V39uRIcuKYCfIWA.png)
 
 ### STEP 8: Alice split Method: splitDAO()
@@ -208,8 +206,6 @@ During the split the following things happen:
 5. Alice's DAO tokens are burned.
 
 ### STEP 9: 10 more lamps are sold 
-
-Method: `splitDAO()`
 
 ![](https://cdn-images-1.medium.com/max/800/1*9g3-zN38cjYdtfi-AmuWPg.png)
 
@@ -229,7 +225,7 @@ Method: `retrieveDAOreward(true)`
 
 ### STEP 12: Bob gets his rewards 
 
-Method: `retrieveDAOreward(true)`
+Method: `getMyReward()`
 
 ![](https://cdn-images-1.medium.com/max/800/1*ooRkgyzFJKmCYiiDdwGR_g.png)
 
@@ -249,7 +245,7 @@ Method: `executeProposal()`
 
 In this case, DAOAl will not receive nothing because It already received 3Ξ that is exactly 70*(3/(67+3))
 
-### STEP 16: 10 DAO aprobe to send his DAOrewards to the main DAO account. Method: retrieveDAOreward(true)
+### STEP 16: DAO approbe to send his DAOrewards to the main DAO account. 
 
 Method: retrieveDAOreward(false)
 
