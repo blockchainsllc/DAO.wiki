@@ -225,7 +225,7 @@ The DAOAl main account will increase by 2Ξ more.
 
 Method: `retrieveDAOreward(true)`
 
-![](https://cdn-images-1.medium.com/max/800/1*CoEFjxVzYgwUdRUuh7Oe7A.png)
+![](https://cdn-images-1.medium.com/max/1600/1*Pr93vIfiC5a0YEqZTjDbQQ.png)
 
 ### STEP 12: Bob gets his rewards 
 
