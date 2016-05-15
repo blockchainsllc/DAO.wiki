@@ -35,5 +35,4 @@ The new DAO will have a proposal deposit of 0. Therefore one of the first action
 ### Warnings
 In the case of a solo split, a split where you simply want to split out alone and take your portion of the ether, then there is something that you should be aware of. Anyone can join you in this solo split. If someone with more tokens than you tries to join, he can make your life difficult by downvoting all your proposals. He will never be able to steal your ETH since you will be the curator but he can block you taking your ETH out by also blocking his ETH inside with yours.
 
-The way to avoid such a scenario is to wait almost until the end of the proposal debate period. Then check if the proposal has any other votes except from yours. If it does and they hold more tokens than you then don't call `splitDAO()`. If not then call `splitDAO()` at that very last minute and you will be sure that nobody will follow you.
-
+The way to avoid such a scenario is to check after the `votingDeadline` if the proposal has any other votes except from yours. If it does and they hold more tokens than you then don't call `splitDAO()`. If not then call `splitDAO()` and be certain that nobody will follow you in your new solo DAO.
