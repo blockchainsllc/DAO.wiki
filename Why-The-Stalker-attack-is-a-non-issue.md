@@ -1,5 +1,5 @@
 ##Introduction
-Lately in the slack and also in reddit there has been a lot of talk about the stalker attack. It’s a very high-risk attack for the attacker to the point that it makes no sense as an attack. Perhaps if someone has too much money and wants to annoy other people he can attempt that but still he has nothing to gain as this section attempts to show.
+Lately in slack and reddit there has been a lot of talk about the stalker attack. It’s a very high-risk attack for the attacker to the point that it makes no sense as an attack. Perhaps if someone has too much money and wants to annoy other people he can attempt that but still he has nothing to gain as this section attempts to show.
 
 ## Description
 The scenario is as follows. A malicious Dao Token Holder (DTH) will make bots that will vote in all split proposals where the amount of tokens at stake is less than the amount of tokens the attacker is comfortable playing with.
