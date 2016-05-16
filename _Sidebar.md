@@ -6,5 +6,6 @@
 - [The DAO Accounting](Understanding-the-DAO-accounting)
 - [Proposal Creation](How-to-create-a-proposal)
 - [Token Creation and Transfer](How-to-create-and-transfer-tokens)
-    - [DAO Splits](How-to-split-the-DAO)
 - [Proposal Voting and Executing](How-to-vote-and-execute-a-proposal)
+- [DAO Splits](How-to-split-the-DAO)
+    -[Why Stalking Solo Splitters Makes No Sense](Why-The-Stalker-attack-is-a-non-issue)
