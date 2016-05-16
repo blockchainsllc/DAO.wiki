@@ -1,5 +1,5 @@
 ##Introduction
-Lately in slack and reddit there has been a lot of talk about the stalker attack. It’s a very high-risk attack for the attacker to the point that it makes no sense as an attack. Perhaps if someone has too much money and wants to annoy other people he can attempt that but still he has nothing to gain as this section attempts to show.
+Lately there has been a lot of talk about the stalker attack. It’s a very high-risk attack for the person conducting it to the point that it makes no sense as an attack. Perhaps if someone has too much money and wants to annoy other people he can attempt that but still he has nothing to gain and a lot to lose as this section attempts to show.
 
 ## Description
 The scenario is as follows. A malicious Dao Token Holder (DTH) will make bots that will vote in all split proposals where the amount of tokens at stake is less than the amount of tokens the attacker is comfortable playing with.
@@ -10,7 +10,7 @@ From this point on both the victim and the attacker are locked. The attacker wil
 
 The only thing that can happen now is that the attacker can blackmail the victim promising them to allow them to get 70% (for example) of their money out while the other 30%  would be the profit the attacker makes.
 
-The problem with any such attack is that the victim should trust the attacker. And that is not going to happen since you have absolutely no guarantees from the attacker. So in essence the attacker would achieve nothing, apart from locking someone else with him in a DAO where they can both do nothing.
+The problem with any such attack is that the victim should trust the attacker. And that is not going to happen since you have absolutely no guarantees from the attacker. So in essence the attacker would achieve nothing, apart from locking someone else with him in a DAO where they can both do nothing ... or so the attacker thinks. Refer to the Solutions section to see how patience can save the victim and cost the attacker all his money.
 
 ## Prevention
 
