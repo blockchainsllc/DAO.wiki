@@ -6,5 +6,5 @@
 - [The DAO Accounting](Understanding-the-DAO-accounting)
 - [Proposal Creation](How-to-create-a-proposal)
 - [Token Creation and Transfer](How-to-create-and-transfer-tokens)
-- [DAO Splits](How-to-split-the-DAO)
+    - [DAO Splits](How-to-split-the-DAO)
 - [Proposal Voting and Executing](How-to-vote-and-execute-a-proposal)
