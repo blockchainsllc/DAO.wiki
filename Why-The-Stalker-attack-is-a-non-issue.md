@@ -31,7 +31,7 @@ So as a result you would safely be split alone in your own solo DAO.
 
 ### Robbing The Attacker
 
-*Note:* If the attacker is smart then he can circumvent some of the actions taken in this approach. This makes it a not so perfect counterattack but I am leaving it here for educational purposes.
+*Note:* If the attacker is smart then he can circumvent some of the actions taken in this approach but in the end he will end up losing time and still get trapped.
 
 If both you and the attacker are in the new child DAO then you can repeatedly call [`halveMinQuorum()`] (https://github.com/slockit/DAO/blob/master/DAO.sol#L833) so that you can pass any proposal you want with as little tokens as possible. If the attacker is smart he can also make proposals all the time to reach the minimum Quorum and as such get it back to the original.
 
@@ -49,9 +49,9 @@ The final result of this would be:
 3. The “victim” has most of his/her money out safely in a 3rd DAO from where he/she can forward them wherever he/she wants.
 4. The “victim” also has enough tokens back in the 2nd DAO to make the attacker’s life miserable so that he/she can make more proposals and keep trying to steal all of the attacker’s money and since he/she is still the curator of the 2nd DAO can also claim rewards of the original DAO as soon as the attacker is dealt with.
 
-To counterattack the scenario above the attacker could also start splitting his tokens accordingly to keep enough unblocked to be able to still block you. This will start a tit-for-tat with the attacker where nobody has anything to gain, is not easily automated and would need to keep the attacker on his toes so that he does not lose all his money.
+To counterattack the scenario above the attacker could also start splitting his tokens accordingly to keep enough unblocked to be able to still block you. This will start a tit-for-tat where both the attacker and the victim will be splitting their tokens. The attacker will always need to have a little more than the victim in each account to be able to block the victim's votes putting him at a big disadvantage.
 
-This makes the stalker attack even more a waste of time for the attacker.
+This makes the stalker attack even more a waste of time for the attacker since he can never get anything out due to not being the curator, he can only lose the money he has there because the victim has control of the whitelist.
 
 ## Conclusion 
 
