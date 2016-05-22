@@ -1,17 +1,22 @@
 ##Introduction
-Lately there has been a lot of talk about the stalker attack. It’s a very high-risk attack for the person conducting it to the point that it makes no sense economically. Perhaps if someone has too much money and wants to annoy other people by giving it to them. This attack cannot be see as more than mildly annoying and potentially very lucrative for the victim. 
+Lately there has been a lot of talk about the stalker attack. It’s a very high-risk attack for the person conducting it. The "victime"
+1. Ends up losing 0.01*N ETH + gas, where K is the number of tokens you transfer, and the attacker transfers K + N tokens. 
+2. The attacker loses all reward tokens.
+3. The attacker loses alot of time and gas.
 
 ## Description
-The scenario is as follows. A malicious DAO Token Holder (DTH) will make bots that will vote in all split proposals where the the attacker will have 51% of the tokens and be able to prevent to victim from with drawing the tokens until a ransom is paid. Here we will show that this attack will be seen comming, and that even if you are the vitim of it you can still withdraw the majority of your tokens. Losing 0.01*N ETH + gas, where K is the number of tokens you transfer, and the attacker transfers K + N tokens . Finally the attacker loses all his reward tokens.
+The scenario is as follows. A malicious DAO Token Holder (DTH) will make bots that will vote in all split proposals where the the attacker will have 51% of the tokens and be able to prevent to victim from withdrawing the tokens until a ransom is paid. 
+
+Here we will show that this attack will be seen coming, and that even if you are the victim of it you can still withdraw the majority of your tokens. Losing 0.01*N ETH + gas, where K is the number of tokens you transfer, and the attacker transfers K + N tokens. Finally the attacker loses all his reward tokens.
 
 ## Analysis
 In order to split there is a two step process. First you must vote for a new Curator. In this case we will set ourselves as the new Curator. After the debate period you can see who voted yes on your proposal only these people can join your new DAO. If no one did you are safe from the stalker attack. 
 
 If not and you call `splitDAO()` anyway, an attacker may also call it and essentially you will both end up in the same childDAO with the victim being the curator but not having the majority.
 
-From this point on both the victim and the attacker are locked. The attacker will need the victim to add him to the whitelist so he can be the recipient of anything, and the victim will need the attacker to not out vote him on any proposal.
+From this point on both the victim and the attacker are locked. The attacker will need the victim to add him to the whitelist so he can be the recipient of anything, and the victim will need the attacker to not out vote him on any proposal. Also the attackers rewards are totally under the victims control. 
 
-The only thing that can happen now is that the attacker can blackmail the victim promising them to allow them to get 70% (for example) of their money out while the other 30%  would be the profit the attacker makes.
+The attacker will try blackmail the victim promising them to allow them to get 70% (for example) of their money out while the other 30%  would be the profit the attacker makes. The victim will say no and do the following.
 
 ## Prevention
 
@@ -31,7 +36,7 @@ The attacker would need to wait for this block to be mined in order to see that 
 So as a result you would safely be split alone in your own solo DAO.
 
 ### Robbing The Attacker
-Lets say that these mechanisms didn't happen or were ignored. And you find yourself in a DAO with an attacker. You have 100 (K) tokens and the attacker has 101 (K + 1, N = 1 ). So lets firstly split our tokens in two separate accounts. Each with 50. Now lets make two new proposals to split into two new DAOs. The attacker is in trouble because he needs to split his tokens in order to be able to stalk you to both of these DAOs. But the problem is that he will only have the majority in one of them. 50 in the first DAO and 51 in the second.
+Lets say you find yourself in a DAO with an attacker. You have 100 (K) tokens and the attacker has 101 (K + 1, N = 1 ). So lets firstly split our tokens in two separate accounts. Each with 50. Now lets make two new proposals to split into two new DAOs. The attacker is in trouble because he needs to split his tokens in order to be able to stalk you to both of these DAOs. But the problem is that he will only have the majority in one of them. 50 in the first DAO and 51 in the second.
 
 You can see here that one account can follow you and have the majority. But the other cannot. Because the way tokens get blocked the attacker cannot use both accounts to follow you. The most he can do is follow you to a new account where you have 50/50 split. 
 
