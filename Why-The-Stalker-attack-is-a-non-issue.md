@@ -1,6 +1,6 @@
 ##Introduction
 
-Lately there has been a lot of talk about the stalker attack. It’s a very high-risk attack for the person conducting it to the point that it makes no sense as an attack. Perhaps if someone has too much money and wants to annoy other people he can attempt that but still he has nothing to gain and a lot to lose as this section attempts to show.
+Lately there has been a lot of talk about the stalker attack. It’s a very high-risk attack for the person conducting it to the point that it makes no sense economically. Perhaps if someone has too much money and wants to annoy someone he can attempt it. But still he has nothing to gain and a lot to lose as this section attempts to show.
 
 ##Description
 
@@ -18,7 +18,7 @@ The problem with any such attack is that the victim should trust the attacker. A
 
 ##Prevention
 
-The prevention of the attack is quite straightforward. Before calling splitDAO() make sure that none else apart from you has voted in this proposal. If someone else did, then don’t call splitDAO(). The UI that will be offered by us for voting will actually include a warning for that, by checking if you are trying to split and if other people will follow you in the split.
+The prevention of the attack is quite straightforward. Before calling `splitDAO()` make sure that none else apart from you has voted in this proposal. If someone else did, then don’t call `splitDAO()`. The UI that will be offered by us for voting will actually include a warning for that, by checking if you are trying to split and if other people will follow you in the split.
 
 ## Solution
 
@@ -26,11 +26,11 @@ There are two main ways to address this attack. We will detail them here one by 
 
 ###Split at the last minute
 
-One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call splitDAO() so that after that he can call it himself and join you.
+One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call `splitDAO()` so that after that he can call it himself and join you.
 
-There is a period after which you can no longer call this function. That period is splitDebatePeriod + splitExecutionPeriod. With the average block time being 15 seconds that gives you about that much time to make the splitDAO() and make sure it goes in the very last block before the splitExecutionPeriod expires.
+There is a period after which you can no longer call this function. That period is `splitDebatePeriod + splitExecutionPeriod`. With the average block time being 15 seconds that gives you about that much time to make the `splitDAO()` and make sure it goes in the very last block before the `splitExecutionPeriod` expires.
 
-The attacker would need to wait for this block to be mined in order to see that you actually called splitDAO() and then he will try to do the same to join you. Only he won’t be allowed to do so, since we would be after the period where calling this function would be allowed.
+The attacker would need to wait for this block to be mined in order to see that you actually called `splitDAO()` and then he will try to do the same to join you. Only he won’t be allowed to do so, since we would be after the period where calling this function would be allowed.
 
 So as a result you would safely be split alone in your own solo DAO.
 
@@ -39,11 +39,11 @@ So as a result you would safely be split alone in your own solo DAO.
 There are two main ways to address this attack. We will detail them here one by one.
 Split at the last minute
 
-One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call splitDAO() so that after that he can call it himself and join you.
+One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call `splitDAO()` so that after that he can call it himself and join you.
 
-There is a period after which you can no longer call this function. That period is splitDebatePeriod + splitExecutionPeriod. With the average block time being 15 seconds that gives you about that much time to make the splitDAO() and make sure it goes in the very last block before the splitExecutionPeriod expires.
+There is a period after which you can no longer call this function. That period is `splitDebatePeriod + splitExecutionPeriod`. With the average block time being 15 seconds that gives you about that much time to make the `splitDAO()` and make sure it goes in the very last block before the `splitExecutionPeriod` expires.
 
-The attacker would need to wait for this block to be mined in order to see that you actually called splitDAO() and then he will try to do the same to join you. Only he won’t be allowed to do so, since we would be after the period where calling this function would be allowed.
+The attacker would need to wait for this block to be mined in order to see that you actually called `splitDAO()` and then he will try to do the same to join you. Only he won’t be allowed to do so, since we would be after the period where calling this function would be allowed.
 
 So as a result you would safely be split alone in your own solo DAO.
 
@@ -51,15 +51,15 @@ So as a result you would safely be split alone in your own solo DAO.
 
 Note: If the attacker is smart then he can circumvent some of the actions taken in this approach but in the end he will end up losing time and still get trapped.
 
-If both you and the attacker are in the new child DAO then you can repeatedly call halveMinQuorum() so that you can pass any proposal you want with as little tokens as possible. If the attacker is smart he can also make proposals all the time to reach the minimum Quorum and as such get it back to the original.
+If both you and the attacker are in the new child DAO then you can repeatedly call `halveMinQuorum()` so that you can pass any proposal you want with as little tokens as possible. If the attacker is smart he can also make proposals all the time to reach the minimum Quorum and as such get it back to the original.
 
-After that you need to separate your tokens into 2 different accounts. One with as little tokens as required to pass a proposal (remember you can halveMinQuorum() as much as you want, you are the curator) and the other with the rest of your tokens.
+After that you need to separate your tokens into 2 different accounts. One with as little tokens as required to pass a proposal (remember you can `halveMinQuorum()` as much as you want, you are the curator) and the other with the rest of your tokens.
 
 Subsequently you can add yourself to the whitelist, make a proposal to send all money to yourself, with proposal debate period ranging from 35 to 56 days and vote on it with the account holding the least tokens. This proposal is checkmate for the attacker.
 
-If he does not downvote it he will lose all of his money. So let’s assume he does that. The minute the attacker downvotes the proposal his tokens will be blocked and he won’t be able to execute any subsequent splitDAO().
+If he does not downvote it he will lose all of his money. So let’s assume he does that. The minute the attacker downvotes the proposal his tokens will be blocked and he won’t be able to execute any subsequent `splitDAO()`.
 
-To end it all then you make a new split proposal with minSplitDebate period of 1 week and vote on it. This would give the attacker 34 days to try and join you in your new split attempt. Unfortunately for him even if he votes for the split proposal, he would not be able to call splitDAO() in time because he would be blocked by our other proposal to transfer all of the money to yourself.
+To end it all then you make a new split proposal with `minSplitDebate` period of 1 week and vote on it. This would give the attacker 34 days to try and join you in your new split attempt. Unfortunately for him even if he votes for the split proposal, he would not be able to call `splitDAO()` in time because he would be blocked by our other proposal to transfer all of the money to yourself.
 
 The final result of this would be: 1. The attacker’s money is stuck alone in a DAO where he is not the curator. All his money is lost. 2. The attacker can no longer get rewards from the parent DAO. 3. The “victim” has most of his/her money out safely in a 3rd DAO from where he/she can forward them wherever he/she wants. 4. The “victim” also has enough tokens back in the 2nd DAO to make the attacker’s life miserable so that he/she can make more proposals and keep trying to steal all of the attacker’s money and since he/she is still the curator of the 2nd DAO can also claim rewards of the original DAO as soon as the attacker is dealt with.
 
