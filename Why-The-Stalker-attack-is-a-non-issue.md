@@ -6,24 +6,22 @@ The scenario is as follows. A malicious Dao Token Holder (DTH) will make bots th
 
 In order to split there is a two step process. First you must vote for a new Curator. In this case we will set ourselves as the new Curator. After the debate period you can see who voted yes on your proposal only these people can join your new DAO. If no one did you are safe from the stalker attack. 
 
-If not and you call `splitDAO()` anyway, an attacker may also call it and essentially they will both end up in the same child DAO with the victim being the curator but not having the majority of tokens.
+If not and you call `splitDAO()` anyway, an attacker may also call it and essentially you will both end up in the same child DAO with the victim being the curator but not having the majority of tokens.
 
-From this point on both the victim and the attacker are locked. The attacker will need the victim to add him to the whitelist so he can be the recipient of anything, and the victim will need the attacker to not downvote him in any proposal.
+From this point on both the victim and the attacker are locked. The attacker will need the victim to add him to the whitelist so he can be the recipient of anything, and the victim will need the attacker to not out vote him on any proposal.
 
 The only thing that can happen now is that the attacker can blackmail the victim promising them to allow them to get 70% (for example) of their money out while the other 30%  would be the profit the attacker makes.
 
-The problem with any such attack is that the victim should trust the attacker. And that is not going to happen since you have absolutely no guarantees from the attacker. So in essence the attacker would achieve nothing, apart from locking someone else with him in a DAO where they can both do nothing ... or so the attacker thinks. Refer to the Solutions section to see how patience can save the victim and cost the attacker all his money.
-
 ## Prevention
 
-The prevention of the attack is quite straightforward. Before calling `splitDAO()` make sure that none else apart from you has voted in this proposal. If someone else did, then don’t call `splitDAO()`. The UI that will be offered by us for voting will actually include a warning for that, by checking if you are trying to split and if other people will follow you in the split.
+The prevention of the attack is quite straightforward. Before calling `splitDAO()` make sure that no one else apart from you has voted in this proposal. If someone else did, then don’t call `splitDAO()`. The UI that will be offered by us for voting will actually include a warning for that, by checking if you are trying to split and if other people can follow you.
 
 ## Solution
 There are two main ways to address this attack. We will detail them here one by one.
 
 ### Split at the last minute
 
-One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call `splitDAO()` so that after that he can call it himself and join you.
+One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call `splitDAO()` so that after that he can't call it himself and join you.
 
 There is a period after which you can no longer call this function. That period is `splitDebatePeriod` + `splitExecutionPeriod`. With the average block time being 15 seconds that gives you about that much time to make the `splitDAO()` and make sure it goes in the very last block before the `splitExecutionPeriod` expires.
 
@@ -35,9 +33,9 @@ So as a result you would safely be split alone in your own solo DAO.
 
 *Note:* If the attacker is smart then he can circumvent some of the actions taken in this approach but in the end he will end up losing time and still get trapped.
 
-If both you and the attacker are in the new child DAO then you can repeatedly call [`halveMinQuorum()`] (https://github.com/slockit/DAO/blob/master/DAO.sol#L833) so that you can pass any proposal you want with as little tokens as possible. If the attacker is smart he can also make proposals all the time to reach the minimum Quorum and as such get it back to the original.
+If both you and the attacker are in the new child DAO then you can repeatedly call [`halveMinQuorum()`] (https://github.com/slockit/DAO/blob/master/DAO.sol#L833) so that you can pass any proposal you want with as little less than 51%. But an attacker can just vote against all your proposals.
 
-After that you need to separate your tokens into 2 different accounts. One with as little tokens as required to pass a proposal (remember you can halveMinQuorum() as much as you want, you are the curator) and the other with the rest of your tokens.
+Another approach is that that you need to separate your tokens into 2 different accounts. One with as little tokens as required to pass a proposal (remember you can halveMinQuorum() as much as you want, you are the curator) and the other with the rest of your tokens.
 
 Subsequently you can add yourself to the whitelist, make a proposal to send all money to yourself, with proposal debate period ranging from 35 to 56  days and vote on it with the account holding the least tokens. This proposal is checkmate for the attacker. 
 
