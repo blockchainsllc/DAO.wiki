@@ -7,7 +7,7 @@ The scenario is as follows. A malicious DAO Token Holder (DTH) will make bots th
 ## Analysis
 In order to split there is a two step process. First you must vote for a new Curator. In this case we will set ourselves as the new Curator. After the debate period you can see who voted yes on your proposal only these people can join your new DAO. If no one did you are safe from the stalker attack. 
 
-If not and you call `splitDAO()` anyway, an attacker may also call it and essentially you will both end up in the same child DAO with the victim being the curator but not having the majority of tokens.
+If not and you call `splitDAO()` anyway, an attacker may also call it and essentially you will both end up in the same childDAO with the victim being the curator but not having the majority.
 
 From this point on both the victim and the attacker are locked. The attacker will need the victim to add him to the whitelist so he can be the recipient of anything, and the victim will need the attacker to not out vote him on any proposal.
 
@@ -31,12 +31,11 @@ The attacker would need to wait for this block to be mined in order to see that 
 So as a result you would safely be split alone in your own solo DAO.
 
 ### Robbing The Attacker
+Lets say that these mechanisms didn't happen or were ignored. And you find yourself in a DAO with an attacker. You have 100 (K) tokens and the attacker has 101 (K + 1, N = 1 ). So lets firstly split our tokens in two separate accounts. Each with 50. Now lets make two new proposals to split into two new DAOs. The attacker is in trouble because he needs to split his tokens in order to be able to stalk you to both of these DAOs. But the problem is that he will only have the majority in one of them. 50 in the first DAO and 51 in the second.
 
-*Note:* If the attacker is smart then he can circumvent some of the actions taken in this approach but in the end he will end up losing time and still get trapped.
+You can see here that one account can follow you and have the majority. But the other cannot. Because the way tokens get blocked the attacker cannot use both accounts to follow you. The most he can do is follow you to a new account where you have 50/50 split. 
 
-Lets say that these mechanisms didn't happen or were ignored. And you find yourself in a DAO with an attacker. You have 100 tokens and the attacker has 101. So lets firstly split our tokens in two separate accounts. Each with 50. Now lets make two new proposals to split into two new DAOs. The attacker is in trouble because he needs to split his tokens in order to be able to stalk you to both of these DAOs. But the problem is that he will only have the majority in one of them. 
-
-You can see here that one account can follow you and have the majority. But the other cannot. Because the way tokens get blocked the attacker cannot use both accounts to follow you. The most he can do is follow you to a new account where you have 50/50 split. Then you can repeat and withdraw your ETHER plus some of the attackers if he is dumb enough to stalk you to a DAO you have the majority in. 
+Then you can repeat and withdraw your ETHER plus some of the attackers if he is dumb enough to stalk you to a DAO you have the majority in and are curator. You can then even use `halveMinQuorum` to take all the stalkers ETH in one proposal. 
  
 My favorite part of this attack is that even if the attacker has the majority in the first childDAO they cannot withdraw any rewards to MotherDAO has unless it passes through your account. You have already withdrawn your ETH using the method discribed above. So you should charge the attacker a 10% for giving him the rewards ;-)
 
@@ -44,6 +43,7 @@ The final result of this would be:
 1. The attacker’s money is stuck alone in a DAO where he is not the curator. All his money is lost.
 2. The attacker can no longer get rewards from the parent DAO. 
 3. The “victim” has most of his/her money out safely in a 3rd DAO from where he/she can forward them wherever he/she wants.
+4. The "victim" can use splitting of his tokens and the granular limits to token to escape from the stalker. 
 
 To counterattack the scenario above the attacker could also start splitting his tokens accordingly to keep enough unblocked to be able to still block you. However there is a limit to the granularity of these tokens and as such an attacker would not need to have N +1 tokens but 2N + 1.
 
