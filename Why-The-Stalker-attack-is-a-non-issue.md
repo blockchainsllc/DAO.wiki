@@ -4,7 +4,9 @@ Lately there has been a lot of talk about the stalker attack. It’s a very high
 ## Description
 The scenario is as follows. A malicious Dao Token Holder (DTH) will make bots that will vote in all split proposals where the amount of tokens at stake is less than the amount of tokens the attacker is comfortable playing with.
 
-After the split debate period, if a victim calls `splitDAO()`, the attacker will also call it and essentially they will both end up in the same child DAO with the victim being the curator but not having the majority of tokens.
+In order to split there is a two step process. First you must vote for a new Curator. In this case we will set ourselves as the new Curator. After the debate period you can see who voted yes on your proposal only these people can join your new DAO. If no one did you are safe from the stalker attack. 
+
+If not and you call `splitDAO()` anyway, an attacker may also call it and essentially they will both end up in the same child DAO with the victim being the curator but not having the majority of tokens.
 
 From this point on both the victim and the attacker are locked. The attacker will need the victim to add him to the whitelist so he can be the recipient of anything, and the victim will need the attacker to not downvote him in any proposal.
 
