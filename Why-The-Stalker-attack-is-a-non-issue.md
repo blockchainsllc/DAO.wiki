@@ -1,6 +1,6 @@
 ##Introduction
 
-Lately there has been a lot of talk about the "stalker attack." It’s a very high-risk attack for the person conducting it to the point that it makes no sense economically. Perhaps if someone has too much money and wants to annoy someone they can attempt it. But still they have nothing to gain and a lot to lose as this entry describes.
+Lately there has been a lot of talk about the "stalker attack." It’s a very high-risk attack for the person conducting it to the point that it makes no sense economically. Perhaps if someone has too much money and wants to annoy someone they can attempt it. But still they have nothing to gain and a lot to lose as this post describes.
 
 ##Description
 
