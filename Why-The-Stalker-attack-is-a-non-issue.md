@@ -59,7 +59,7 @@ At this point the attacker is cornered and all of his money is going to be lost.
 
 The end result is that the victim robs the attacker. The attacker can also decide to split again to save himself. Then he will lose all rewards from the mother DAO, while the victim will get at least twice the rewards, since he will also have the victim's rewards. 
 
-The attacker has no guarantee that he will always get the transaction in the right block. The first time he fails he loses his money. The likelihood is that he will fail. Given that the attacker has to win every time and the victim has to only win once in order to escape and that the victim has infinite attempts. It becomes a certainty that he will escape.
+The attacker has no guarantee that he will always get the transaction in the right block. The first time he fails he loses his money. The likelihood is that he will fail. Given that the attacker has to win every time and the victim has infinite attempts. It becomes a certainty that he will escape.
 
 ###Split at the last minute
 
