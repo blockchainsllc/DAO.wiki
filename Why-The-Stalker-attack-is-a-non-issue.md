@@ -26,19 +26,25 @@ There are two main ways to address this attack. We will detail them here one by 
 
 ### Robbing The Attacker
 
+If you do end up in a stalker attack situation in your new split DAO there are 2 ways to counter-attack it and rob the attacker of his money. The first way is quite simple, but can also be repelled by a smart attacker. The second one is a little bit more complicated and leaves no escape for the attacker. We will describe both situations below. If you do end up in such a situation and want to repel the attacker we would advise going with the complex scenario.
+
 #### The simplified scenario
 
 If both you and the attacker are in the new child DAO then you can repeatedly call `halveMinQuorum()` so that you can pass any proposal you want with as little tokens as possible. If the attacker is smart he can also make proposals all the time to reach the minimum Quorum and as such get it back to the original.
 
 After that you need to separate your tokens into 2 different accounts. One with as little tokens as required to pass a proposal (remember you can `halveMinQuorum()` as much as you want, you are the curator) and the other with the rest of your tokens.
 
-Subsequently you can add yourself to the whitelist, make a proposal to send all money to yourself, with proposal debate period ranging from 35 to 56 days and vote on it with the account holding the least tokens. This proposal is checkmate for the attacker.
+Subsequently you can add yourself to the whitelist, make a proposal to send all money to yourself, with proposal debate period ranging from 35 to 56 days and vote on it with the account holding the least tokens. This proposal is very dangerous for the attacker.
 
 If he does not downvote it he will lose all of his money. So let’s assume he does that. The minute the attacker downvotes the proposal his tokens will be blocked and he won’t be able to execute any subsequent `splitDAO()`.
 
 To end it all then you make a new split proposal with `minSplitDebate` period of 1 week and vote on it. This would give the attacker 34 days to try and join you in your new split attempt. Unfortunately for him even if he votes for the split proposal, he would not be able to call `splitDAO()` in time because he would be blocked by our other proposal to transfer all of the money to yourself.
 
-The final result of this would be: 1. The attacker’s money is stuck alone in a DAO where he is not the curator. All his money is lost. 2. The attacker can no longer get rewards from the parent DAO. 3. The “victim” has most of his/her money out safely in a 3rd DAO from where he/she can forward them wherever he/she wants. 4. The “victim” also has enough tokens back in the 2nd DAO to make the attacker’s life miserable so that he/she can make more proposals and keep trying to steal all of the attacker’s money and since he/she is still the curator of the 2nd DAO can also claim rewards of the original DAO as soon as the attacker is dealt with.
+The final result of this would be: 
+1. The attacker’s money is stuck alone in a DAO where he is not the curator. All his money is lost. 
+2. The attacker can no longer get rewards from the parent DAO. 
+3. The “victim” has most of his/her money out safely in a 3rd DAO from where he/she can forward them wherever he/she wants.
+4. The “victim” also has enough tokens back in the 2nd DAO to make the attacker’s life miserable so that he/she can make more proposals and keep trying to steal all of the attacker’s money and since he/she is still the curator of the 2nd DAO can also claim rewards of the original DAO as soon as the attacker is dealt with.
 
 #### The complex version of the scenario
 
