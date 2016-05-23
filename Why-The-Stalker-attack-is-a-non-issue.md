@@ -44,10 +44,10 @@ The final result of this would be: 1. The attacker’s money is stuck alone in a
 
 To counterattack the scenario above the attacker could also start separating his tokens accordingly to keep enough unblocked to be able to still block you. In that case what you as the victim can do to rob the attacker is:
 
-1) Make 10 accounts and send a tiny amount of DAO tokens to each one.
-2) An 11th account keeps all of the rest of your DAO tokens.
-3) Make 10 different proposals to send all the money to yourself.
-4) In the last possible block you move all your tokens from the 11th account randomly to one of the 10 accounts that made proposals and vote for it.
+1. Make 10 accounts and send a tiny amount of DAO tokens to each one.
+2. An 11th account keeps all of the rest of your DAO tokens.
+3. Make 10 different proposals to send all the money to yourself.
+4. In the last possible block you move all your tokens from the 11th account randomly to one of the 10 accounts that made proposals and vote for it.
 
 At this point the attacker is cornered and all of his money is going to be lost. He could have a script, which is scanning the network for all pending transactions and try to "guess" where the victim is going to vote and try to follow him. Due to the fast block times and the way the ethereum protocol works, this is not guaranteed to work. He may manage to do it once, maybe twice but the one time the timing is wrong it's game over for the attacker.
 
