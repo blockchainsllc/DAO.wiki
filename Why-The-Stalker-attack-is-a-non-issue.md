@@ -14,7 +14,7 @@ From this point on both the victim and the attacker are locked in a stalemate. T
 
 The attack can only succeed if the attacker can blackmail their victim by promising the victim of a portion of the original ETH they were supposed to receive while keeping their own funds and a portion of the victim's ETH.
 
-The problem with any such proposal is that the victim has no reason to trust the attacker. The attacker would likely achieve nothing, apart from locking up their own funds along with their victim's funds in the new DAO. 
+A problem with any such proposal is that the victim has no reason to trust the attacker. The attacker would likely achieve nothing, apart from locking up their own funds along with their victim's funds in the new DAO. Furthermore the attacker must constantly check new proposals and vote them down to ensure the user does not try and get their tokens out. An optimist could look at this attack as having their ETH in cold storage for a few years. With the added benefits of maybe being able to rob an attacker and controlling their reward tokens.   
 
 ##Prevention
 
@@ -22,7 +22,7 @@ The prevention of the attack is quite straightforward. Before calling `splitDAO(
 
 ## Solution
 
-There are two main ways to address this attack. We will detail them here one by one.
+There are three main ways to address this attack. We will detail them here one by one.
 
 ###Split at the last minute
 
@@ -34,20 +34,8 @@ The attacker would need to wait for this block to be mined in order to see that 
 
 So as a result you would safely be split alone in your own solo DAO.
 
-##Solution
 
-There are two main ways to address this attack. We will detail them here one by one.
-Split at the last minute
-
-One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call `splitDAO()` so that after that he can call it himself and join you.
-
-There is a period after which you can no longer call this function. That period is `splitDebatePeriod + splitExecutionPeriod`. With the average block time being 15 seconds that gives you about that much time to make the `splitDAO()` and make sure it goes in the very last block before the `splitExecutionPeriod` expires.
-
-The attacker would need to wait for this block to be mined in order to see that you actually called `splitDAO()` and then he will try to do the same to join you. Only he won’t be allowed to do so, since we would be after the period where calling this function would be allowed.
-
-So as a result you would safely be split alone in your own solo DAO.
-
-## Robbing The Attacker
+### Robbing The Attacker
 
 Note: If the attacker is smart then he can circumvent some of the actions taken in this approach but in the end he will end up losing time and still get trapped.
 
@@ -67,6 +55,16 @@ To counterattack the scenario above the attacker could also start splitting his 
 
 This makes the stalker attack even more a waste of time for the attacker since he can never get anything out due to not being the curator, he can only lose the money he has there because the victim has control of the whitelist.
 
-##Conclusion
+### Game of Chicken
+An extension to this here where you may be able to gain some of the stalker ETH is to wait until the last second until you call the `vote` or `splitDAO` functions. If you get your transaction in the last block before the time limit runs out the attacker will have to also. You have an information advantage here. 
 
+A somewhat implausible counter to this is that the attacker could monitor the p2p communication of ethereum transactions in order to try and follow you into the last block. Assume the victim pays an exorbitant gas price to be included. The attacker would logically be victim to similar if not higher price.   
+
+Furthermore the victim could set up another account to fill up the last block to almost capacity so there is only space for his transaction. 
+
+Another idea is the attacker faints. Including a transaction that appears genuine in order to cause the attacker to vote when he does not need to. This could be expended into a split situation sending the attacker to A separate DAO while the victim stays put to regain control of his childDAO. 
+
+Getting transactions is not an exact science. I am willing to bet that 1 in 100 will be non deterministic. Thus over 200 splits the bot will fail on average twice. Therefore the victim can split out if he keeps trying. 
+
+##Conclusion
 The stalker attack, though sounds terrifying is a non-issue since it makes zero-sense for the attacker as we have shown above. That point aside, the very conversation around the topic proves that one of the first features a DAO 2.0 should have is a “solo split” option.
