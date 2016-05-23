@@ -1,6 +1,6 @@
 ##Introduction
 
-Lately there has been a lot of talk about the "stalker attack." It’s a very high-risk attack for the person conducting it to the point that it makes no sense economically. Perhaps if someone has too much money and wants to annoy someone they can attempt it. But still they have nothing to gain and a lot to lose as this post describes.
+Lately there has been a lot of talk about the "stalker attack." It’s a very high-risk attack for the person conducting it to the point that it makes no sense financially. Perhaps if someone has too much money and wants to annoy someone they can attempt it. But still they have nothing to gain and a lot to lose as this post describes.
 
 ##Description
 
@@ -12,9 +12,9 @@ If the victim does not have a majority of the votes and calls `splitDAO()' to cr
 
 From this point on both the victim and the attacker are locked in a stalemate. The attacker will need the victim to add them to the whitelist so they can get ETH out of the DAO, and the victim will need the attacker to fail to vote on their proposal so they can get their ETH out of The DAO (the assumed purpose of splitting in the first place).
 
-The attack can only succeed if the attacker can blackmail their victim by promising the victim of a portion of the original ETH they were supposed to receive while keeping their own funds and a portion of the victim's ETH.
+The attacker can only get something out of this if he can blackmail their victim by promising them a portion of the original ETH they were supposed to receive while keeping their own funds and a portion of the victim's ETH.
 
-A problem with any such proposal is that the victim has no reason to trust the attacker. The attacker would likely achieve nothing, apart from locking up their own funds along with their victim's funds in the new DAO. Furthermore the attacker must constantly check new proposals and vote them down to ensure the user does not try and get their tokens out. An optimist could look at this attack as having their ETH in cold storage for a few years. With the added benefits of maybe being able to rob an attacker and controlling their reward tokens.   
+A problem with any such proposal is that the victim has no reason to trust the attacker. The attacker would likely achieve nothing, apart from locking up their own funds along with their victim's funds in the new DAO. Furthermore the attacker must constantly check new proposals and vote them down to ensure the user does not try and get their tokens out. Check out the next 2 sections to see how to prevent the attack from happening and if it happens, how to solve it and rob the attacker. 
 
 ##Prevention
 
@@ -22,18 +22,7 @@ The prevention of the attack is quite straightforward. Before calling `splitDAO(
 
 ## Solution
 
-There are three main ways to address this attack. We will detail them here one by one.
-
-###Split at the last minute
-
-One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call `splitDAO()` so that after that he can call it himself and join you.
-
-There is a period after which you can no longer call this function. That period is `splitDebatePeriod + splitExecutionPeriod`. With the average block time being 15 seconds that gives you about that much time to make the `splitDAO()` and make sure it goes in the very last block before the `splitExecutionPeriod` expires.
-
-The attacker would need to wait for this block to be mined in order to see that you actually called `splitDAO()` and then he will try to do the same to join you. Only he won’t be allowed to do so, since we would be after the period where calling this function would be allowed.
-
-So as a result you would safely be split alone in your own solo DAO.
-
+There are two main ways to address this attack. We will detail them here one by one.
 
 ### Robbing The Attacker
 
@@ -63,6 +52,16 @@ To counterattack the scenario above the attacker could also start separating his
 At this point the attacker is cornered and all of his money is going to be lost. He could have a script, which is scanning the network for all pending transactions and try to "guess" where the victim is going to vote and try to follow him. Due to the fast block times and the way the ethereum protocol works, this is not guaranteed to work. He may manage to do it once, maybe twice but the one time the timing is wrong it's game over for the attacker.
 
 The end result is that the victim robs the attacker. The attacker can also decide to split again to save himself. Then he will lose all rewards from the mother DAO, while the victim will get at least twice the rewards, since he will also have the victim's rewards.
+
+###Split at the last minute
+
+One way to make sure that nobody will follow you to the new DAO is to wait until the very last minute to split. Say that both you and the attacker have voted for the split proposal. The attacker’s bot would be waiting until you call `splitDAO()` so that after that he can call it himself and join you.
+
+There is a period after which you can no longer call this function. That period is `splitDebatePeriod + splitExecutionPeriod`. With the average block time being 15 seconds that gives you about that much time to make the `splitDAO()` and make sure it goes in the very last block before the `splitExecutionPeriod` expires.
+
+The attacker would need to wait for this block to be mined in order to see that you actually called `splitDAO()` and then he will try to do the same to join you. Only he won’t be allowed to do so, since we would be after the period where calling this function would be allowed.
+
+So as a result you would safely be split alone in your own solo DAO.
 
 ##Conclusion
 The stalker attack, though sounds terrifying is a non-issue since it makes zero-sense for the attacker as we have shown above. That point aside, the very conversation around the topic proves that one of the first features a DAO 2.0 should have is a “solo split” option.
