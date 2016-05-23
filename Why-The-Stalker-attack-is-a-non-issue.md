@@ -64,16 +64,5 @@ At this point the attacker is cornered and all of his money is going to be lost.
 
 The end result is that the victim robs the attacker. The attacker can also decide to split again to save himself. Then he will lose all rewards from the mother DAO, while the victim will get at least twice the rewards, since he will also have the victim's rewards.
 
-### Game of Chicken
-An extension to this here where you may be able to gain some of the stalker ETH is to wait until the last second until you call the `vote` or `splitDAO` functions. If you get your transaction in the last block before the time limit runs out the attacker will have to also. You have an information advantage here. 
-
-A somewhat implausible counter to this is that the attacker could monitor the p2p communication of ethereum transactions in order to try and follow you into the last block. Assume the victim pays an exorbitant gas price to be included. The attacker would logically be victim to similar if not higher price.   
-
-Furthermore the victim could set up another account to fill up the last block to almost capacity so there is only space for his transaction. 
-
-Another idea is the attacker faints. Including a transaction that appears genuine in order to cause the attacker to vote when he does not need to. This could be expended into a split situation sending the attacker to A separate DAO while the victim stays put to regain control of his childDAO. 
-
-Getting transactions is not an exact science. I am willing to bet that 1 in 100 will be non deterministic. Thus over 200 splits the bot will fail on average twice. Therefore the victim can split out if he keeps trying. 
-
 ##Conclusion
 The stalker attack, though sounds terrifying is a non-issue since it makes zero-sense for the attacker as we have shown above. That point aside, the very conversation around the topic proves that one of the first features a DAO 2.0 should have is a “solo split” option.
