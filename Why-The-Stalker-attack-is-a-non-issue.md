@@ -37,7 +37,7 @@ So as a result you would safely be split alone in your own solo DAO.
 
 ### Robbing The Attacker
 
-Note: If the attacker is smart then he can circumvent some of the actions taken in this approach but in the end he will end up losing time and still get trapped.
+#### The simplified scenario
 
 If both you and the attacker are in the new child DAO then you can repeatedly call `halveMinQuorum()` so that you can pass any proposal you want with as little tokens as possible. If the attacker is smart he can also make proposals all the time to reach the minimum Quorum and as such get it back to the original.
 
@@ -51,9 +51,18 @@ To end it all then you make a new split proposal with `minSplitDebate` period of
 
 The final result of this would be: 1. The attacker’s money is stuck alone in a DAO where he is not the curator. All his money is lost. 2. The attacker can no longer get rewards from the parent DAO. 3. The “victim” has most of his/her money out safely in a 3rd DAO from where he/she can forward them wherever he/she wants. 4. The “victim” also has enough tokens back in the 2nd DAO to make the attacker’s life miserable so that he/she can make more proposals and keep trying to steal all of the attacker’s money and since he/she is still the curator of the 2nd DAO can also claim rewards of the original DAO as soon as the attacker is dealt with.
 
-To counterattack the scenario above the attacker could also start splitting his tokens accordingly to keep enough unblocked to be able to still block you. This will start a tit-for-tat where both the attacker and the victim will be splitting their tokens. The attacker will always need to have a little more than the victim in each account to be able to block the victim's votes putting him at a big disadvantage.
+#### The complex version of the scenario
 
-This makes the stalker attack even more a waste of time for the attacker since he can never get anything out due to not being the curator, he can only lose the money he has there because the victim has control of the whitelist.
+To counterattack the scenario above the attacker could also start separating his tokens accordingly to keep enough unblocked to be able to still block you. In that case what you as the victim can do to rob the attacker is:
+
+1) Make 10 accounts and send a tiny amount of DAO tokens to each one.
+2) An 11th account keeps all of the rest of your DAO tokens.
+3) Make 10 different proposals to send all the money to yourself.
+4) In the last possible block you move all your tokens from the 11th account randomly to one of the 10 accounts that made proposals and vote for it.
+
+At this point the attacker is cornered and all of his money is going to be lost. He could have a script, which is scanning the network for all pending transactions and try to "guess" where the victim is going to vote and try to follow him. Due to the fast block times and the way the ethereum protocol works, this is not guaranteed to work. He may manage to do it once, maybe twice but the one time the timing is wrong it's game over for the attacker.
+
+The end result is that the victim robs the attacker. The attacker can also decide to split again to save himself. Then he will lose all rewards from the mother DAO, while the victim will get at least twice the rewards, since he will also have the victim's rewards.
 
 ### Game of Chicken
 An extension to this here where you may be able to gain some of the stalker ETH is to wait until the last second until you call the `vote` or `splitDAO` functions. If you get your transaction in the last block before the time limit runs out the attacker will have to also. You have an information advantage here. 
