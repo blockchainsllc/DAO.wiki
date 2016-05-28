@@ -12,7 +12,7 @@ There is an exception to this rule. When making a proposal for a new Curator, th
 
 * `transactionData`: The data of the proposed transaction. This is used to call functions in the case the `recipient` is a smart contract, and optionally to provide the function parameters of this smart contract to the DAO itself.
 
-* `debatingPeriod`: The amount of time (in seconds!) to debate and vote on the proposal. Unless this is a proposal for a new Curator, this has to be at least 2 weeks (`= 1209600` seconds). For a new Curator proposal the minimum is 1 week. It is suggested to have a longer debating and voting period for controversial proposals or when a high amount of ether is proposed to be transferred. The maximum debating period is 8 weeks.
+* `debatingPeriod`: The amount of time (in seconds!) to debate and vote on the proposal. Unless this is a proposal for a new Curator, this has to be at least 2 weeks (`= 1209600` seconds). For a new Curator proposal the minimum is 1 week. It is suggested to have a longer debating and voting period for controversial proposals or when a high amount of ether is proposed to be transferred. The maximum debating period is 8 weeks (`= 4838400` seconds).
 
 * `newCurator`: This is a bool which can only be `true` or `false`. This is `true` in the case this is a proposal for a new Curator, `false` otherwise.
 
