@@ -1,4 +1,4 @@
-In windows
+# In windows
 
 ### 1. Right click on your Ethereum Wallet icon and select properties
 <img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/>
@@ -16,7 +16,7 @@ Note: You go to a test version by using http://vote.daohub.org/#T159fe90ac850c89
 ### 5. You should see a list of open votes
 <img src='https://ipfs.pics/ipfs/QmcLFCnixvqbuq8GB7M7DLYSS4PXqnBvtdjvYYjtK6SDeT'/>
 
-### 6. Click on one of the votes to see the Yes and No buttons along with how the vote is going so far.
+### 6. Click on one of the votes to see the Yes and No buttons along with how the vote is progressing.
 <img src='https://ipfs.pics/ipfs/QmPFoBMLpGNRmrn4L4e6ZW6rpRkDVBxuQFs5eQeGAntCfi'/>
 
 ### 7. Click on "Yes" or "No", to indicate your vote
