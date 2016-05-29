@@ -4,12 +4,25 @@ call it from the command line with `--mode mist`
 In windows
 
 ### 1. Right click on your Ethereum Wallet icon and select properties
-<img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/></a>
+<img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/>
 
 ### 2. In target box add -mode mist.
-<img src='https://ipfs.pics/ipfs/QmaUX5dZhypuH9feMjRHA12hsgwcoGsx3TZi1agoQS9YJ3'/></a>
+<img src='https://ipfs.pics/ipfs/QmaUX5dZhypuH9feMjRHA12hsgwcoGsx3TZi1agoQS9YJ3'/>
+
+### 3. Start Mist and wait until it is in sync. Then select 'browse'
+<img src='https://ipfs.pics/ipfs/QmVUqp3AMqVLy33o33dn8WF4j9t9sXSanV2aTRwD2f8BeF'/>
+
+### 4. Select the address bar and replace with http://vote.daohub.org/#T159fe90ac850c895e4fd144e705923cfa042d974
+<img src='https://ipfs.pics/ipfs/QmRRJZ8KU5eJW1dfwMdh5eo4H5phqrKrY1fMGXxJksdSV8'/>
+
+### 5. You should see a list of open votes
+<img src='https://ipfs.pics/ipfs/QmTNnfsWsk3JkxBDk8FibeeFVbYkoQ6Ye8VRMa4GCD6T9i'/>
+
+### 6. Click on one of the votes to see the Yes and No buttons along with how the vote is going so far.
+<img src='https://ipfs.pics/ipfs/QmRRJZ8KU5eJW1dfwMdh5eo4H5phqrKrY1fMGXxJksdSV8'/>
 
 
-In a mac you do blah
+
+## On a mac 
 
 screen shot
