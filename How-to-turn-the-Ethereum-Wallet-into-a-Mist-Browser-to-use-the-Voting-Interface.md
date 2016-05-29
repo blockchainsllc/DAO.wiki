@@ -7,7 +7,7 @@ In windows you do blah blah blah
 ![Right Click mist icon](https://ipfs.pics/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs)
 
 2. In target box add "-mode mist"
-![](https://ipfs.pics/QmaUX5dZhypuH9feMjRHA12hsgwcoGsx3TZi1agoQS9YJ3)
+![](http://ipfs.pics/QmaUX5dZhypuH9feMjRHA12hsgwcoGsx3TZi1agoQS9YJ3)
 
 screen shot
 
