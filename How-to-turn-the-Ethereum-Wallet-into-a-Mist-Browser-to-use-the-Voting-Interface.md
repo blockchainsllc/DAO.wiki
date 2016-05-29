@@ -16,9 +16,7 @@ In windows
 <img src='https://ipfs.pics/ipfs/QmTNnfsWsk3JkxBDk8FibeeFVbYkoQ6Ye8VRMa4GCD6T9i'/>
 
 ### 6. Click on one of the votes to see the Yes and No buttons along with how the vote is going so far.
-<img src='https://ipfs.pics/ipfs/QmRRJZ8KU5eJW1dfwMdh5eo4H5phqrKrY1fMGXxJksdSV8'/>
-
-
+<img src='https://ipfs.pics/ipfs/QmPFoBMLpGNRmrn4L4e6ZW6rpRkDVBxuQFs5eQeGAntCfi'/>
 
 ## On a mac 
 
