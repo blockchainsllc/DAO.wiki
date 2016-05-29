@@ -1,5 +1,7 @@
 To watch the DAO contract in the Mist wallet make sure to use a [Mist version >= 0.6.2](https://github.com/ethereum/mist/releases). For screenshots you can check [here](https://daohub.org/voting.html). 
 
+For a tutorial video (Click here)[https://www.youtube.com/watch?v=V_KJ84jkPi8&feature=youtu.be]
+
 ### Watching the DAO token
 
 Click *Watch Token*
