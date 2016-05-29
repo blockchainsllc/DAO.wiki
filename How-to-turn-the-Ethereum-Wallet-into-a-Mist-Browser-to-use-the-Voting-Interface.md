@@ -9,8 +9,9 @@ In windows
 ### 3. Start Mist and wait until it is in sync. Then select 'browse'
 <img src='https://ipfs.pics/ipfs/QmVUqp3AMqVLy33o33dn8WF4j9t9sXSanV2aTRwD2f8BeF'/>
 
-### 4. Select the address bar and replace with http://vote.daohub.org/#T159fe90ac850c895e4fd144e705923cfa042d974
+### 4. Select the address bar and replace with http://vote.daohub.org/
 <img src='https://ipfs.pics/ipfs/QmRQL7m3nBDvtiptC7TtvUCQVvcYcvHkUC7saytu3yB3MZ'/>
+Note: You go to a test version by using http://vote.daohub.org/#T159fe90ac850c895e4fd144e705923cfa042d974 instead
 
 ### 5. You should see a list of open votes
 <img src='https://ipfs.pics/ipfs/QmTNnfsWsk3JkxBDk8FibeeFVbYkoQ6Ye8VRMa4GCD6T9i'/>
