@@ -3,8 +3,7 @@ In windows
 ### 1. Right click on your Ethereum Wallet icon and select properties
 <img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/>
 
-### 2. In target box add 
-`-mode mist.`
+### 2. In target box add `-mode mist.`
 <img src='https://ipfs.pics/ipfs/QmaUX5dZhypuH9feMjRHA12hsgwcoGsx3TZi1agoQS9YJ3'/>
 
 ### 3. Start Mist and wait until it is in sync. Then select 'browse'
