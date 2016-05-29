@@ -19,6 +19,10 @@ Note: You go to a test version by using http://vote.daohub.org/#T159fe90ac850c89
 ### 6. Click on one of the votes to see the Yes and No buttons along with how the vote is going so far.
 <img src='https://ipfs.pics/ipfs/QmPFoBMLpGNRmrn4L4e6ZW6rpRkDVBxuQFs5eQeGAntCfi'/>
 
+### 7. Click on "Yes" or "No", to indicate your vote
+
+### 8. 
+
 ## On a mac 
 
 to open mist with the Ethereum Wallet 0.7.4
