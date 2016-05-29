@@ -1,7 +1,7 @@
 to open mist with the Ethereum Wallet 0.7.4
 call it from the command line with `--mode mist`
 
-In windows you do blah blah blah
+In windows
 
 ### 1. Right click on your Ethereum Wallet icon and select properties
 <img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/></a>
