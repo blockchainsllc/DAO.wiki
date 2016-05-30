@@ -9,14 +9,15 @@ Guide for
 # Windows
 
 ### 1. Select Properties
-Right click on your Ethereum Wallet icon and select properties
+Right click on your Ethereum Wallet icon and select properties <br \>
 <img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/>
 
 ### 2. Change Mode
-In target box add `--mode mist` <br \>
+In target box add `--mode mist` to the end of the command<br \>
 <img src='https://ipfs.pics/ipfs/QmSUKRYtJ8CDatDTfUQP7cjPB47qEj1fXqUDQn298HZrpb'/>
 
-### 3. Start Mist and wait until it is in sync. Then select 'browse'
+### 3. Start Mist
+Start Mist and wait until it is in sync. Then select 'browse' button<br \>
 <img src='https://ipfs.pics/ipfs/QmVUqp3AMqVLy33o33dn8WF4j9t9sXSanV2aTRwD2f8BeF'/>
 
 ### 4. Select the address bar and replace with https://vote.daohub.org/
