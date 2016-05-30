@@ -34,7 +34,7 @@ Note: You go to a test version by using http://vote.daohub.org/#T159fe90ac850c89
 ### 9. Well done, job done!
 <img src='https://ipfs.pics/ipfs/QmXU7FoQoTBCprjvkXTXewQQ927r6L6zbFBGLNcfx2FZzs'/>
 
-#Mac OS
+#MacOS
 
 to open mist with the Ethereum Wallet 0.7.4
 call it from the command line with `--mode mist`
