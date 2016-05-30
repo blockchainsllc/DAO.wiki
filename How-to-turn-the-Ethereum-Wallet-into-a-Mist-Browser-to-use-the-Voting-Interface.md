@@ -49,7 +49,7 @@ Enter your password<br \>
 <img src='https://ipfs.pics/ipfs/QmdceihAuKFmzVAzzefQqEfiW8tvKYVwVoz4awmBKD8Qxs'/>
 
 ### 9. All Done
-Congratulations, you voted. Now continue and select other proposal to vote on, or close your mist browser 
+Congratulations, you voted. Now click "Got It" and continue to select other proposals to vote on, or close your mist browser. 
 <img src='https://ipfs.pics/ipfs/QmXU7FoQoTBCprjvkXTXewQQ927r6L6zbFBGLNcfx2FZzs'/>
 
 #MacOS
