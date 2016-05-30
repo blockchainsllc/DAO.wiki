@@ -45,7 +45,7 @@ Click on "Yes" or "No", to indicate your vote<br \>
 <img src='https://ipfs.pics/ipfs/QmUy1fe7LuEjbrE4rzDUr3J6DqrPUe9V4gbZRUPF2uxXZS'/>
 
 ### 8. Enter password
-Enter your password<br \>
+Enter the wallet password. You would have created this when you created the wallet <br \>
 <img src='https://ipfs.pics/ipfs/QmdceihAuKFmzVAzzefQqEfiW8tvKYVwVoz4awmBKD8Qxs'/>
 
 ### 9. All Done
