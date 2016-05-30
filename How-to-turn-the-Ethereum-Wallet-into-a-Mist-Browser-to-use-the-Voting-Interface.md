@@ -13,15 +13,20 @@
 <img src='https://ipfs.pics/ipfs/QmRQL7m3nBDvtiptC7TtvUCQVvcYcvHkUC7saytu3yB3MZ'/>
 Note: You go to a test version by using http://vote.daohub.org/#T159fe90ac850c895e4fd144e705923cfa042d974 instead
 
-### 5. You should see a list of open votes
-<img src='https://ipfs.pics/ipfs/QmcLFCnixvqbuq8GB7M7DLYSS4PXqnBvtdjvYYjtK6SDeT'/>
+### 5. Click add to add as a 'DAPP'
+<img src='https://ipfs.pics/ipfs/QmaNSfz4c8PPvM4zcAHKn4sF9Di8M2U1udzR5QMHg2aAS2'/>
 
-### 6. Click on one of the votes to see the Yes and No buttons along with how the vote is progressing.
-<img src='https://ipfs.pics/ipfs/QmPFoBMLpGNRmrn4L4e6ZW6rpRkDVBxuQFs5eQeGAntCfi'/>
+### 6. Select the account you want to use for voting
+<img src='https://ipfs.pics/ipfs/QmU3cGu6bGH3ucXVtB6bspQTNid93z1oLhRrrybMY9eKYQ'/>
 
 ### 7. Click on "Yes" or "No", to indicate your vote
+<img src='https://ipfs.pics/ipfs/QmUy1fe7LuEjbrE4rzDUr3J6DqrPUe9V4gbZRUPF2uxXZS'/>
 
-### 8. 
+### 8. Enter your password
+<img src='https://ipfs.pics/ipfs/QmdceihAuKFmzVAzzefQqEfiW8tvKYVwVoz4awmBKD8Qxs'/>
+
+### 9. Well done, job done!
+<img src='https://ipfs.pics/ipfs/QmXU7FoQoTBCprjvkXTXewQQ927r6L6zbFBGLNcfx2FZzs'/>
 
 ## On a mac 
 
