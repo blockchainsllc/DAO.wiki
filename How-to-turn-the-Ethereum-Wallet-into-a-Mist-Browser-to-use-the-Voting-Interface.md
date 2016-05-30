@@ -4,7 +4,7 @@
 <img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/>
 
 ### 2. In target box add `-mode mist.`
-<img src='https://ipfs.pics/ipfs/QmaUX5dZhypuH9feMjRHA12hsgwcoGsx3TZi1agoQS9YJ3'/>
+<img src='https://ipfs.pics/ipfs/QmSUKRYtJ8CDatDTfUQP7cjPB47qEj1fXqUDQn298HZrpb'/>
 
 ### 3. Start Mist and wait until it is in sync. Then select 'browse'
 <img src='https://ipfs.pics/ipfs/QmVUqp3AMqVLy33o33dn8WF4j9t9sXSanV2aTRwD2f8BeF'/>
