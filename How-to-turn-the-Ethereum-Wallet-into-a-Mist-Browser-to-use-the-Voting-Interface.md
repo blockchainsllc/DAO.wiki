@@ -2,7 +2,7 @@ Guide for
 * [Windows](#Windows)
     1. [Properties](#1. Right click on your Ethereum Wallet icon and select properties)
     1. [Mist Mode](### 2. In target box add `--mode mist`)
-* [MacOS](#MacOS)
+* [MacOST](#MacOS)
 
 ---
 
@@ -36,7 +36,7 @@ Note: You go to a test version by using http://vote.daohub.org/#T159fe90ac850c89
 ### 9. Well done, job done!
 <img src='https://ipfs.pics/ipfs/QmXU7FoQoTBCprjvkXTXewQQ927r6L6zbFBGLNcfx2FZzs'/>
 
-#Mac OS
+#Mac OST
 
 to open mist with the Ethereum Wallet 0.7.4
 call it from the command line with `--mode mist`
