@@ -1,10 +1,10 @@
 ##Introduction
 
-Lately there has been a lot of talk about the "stalker attack." It’s a very high-risk attack for the person conducting it to the point that it makes no sense financially. Perhaps if someone has too much money and wants to annoy someone they can attempt it. But still they have nothing to gain and a lot to lose as this post describes.
+The "Stalker Attack" has been discussed for several weeks now. It’s a very high-risk attack for the person conducting it it requires a high investment of time and requires the attacker to put their ETH in a child-DAO where they are attacking the new Curator. Perhaps if someone has too much money and wants to annoy someone they can attempt it, but still the only reward guarenteed by this attack is the slight annoyance of the person they are "Stalking."
 
 ##Description
 
-The "attack" is as follows. A malicious DAO Token Holder will spend countless hours making bots that will vote in split proposals where the amount of tokens at stake is less than the amount of tokens the malicious DAO Token Holder is comfortable losing.
+The "attack" is as follows. A malicious DAO Token Holder will spend countless hours making bots and testing those bots that will vote "yes" in any split proposals where the amount of tokens at stake is less than the amount of tokens the malicious DAO Token Holder is comfortable losing.
 
 Splitting is a multi-step process. First the "victim" must create a proposal for a new Curator and vote for it. In most cases, the victim will set themselves as the new Curator. After the debate period ends the victim can see who voted yes on their proposal, only these DAO Token Holders can burn their DAO Tokens to join the newDAO. If only the "victim" voted for the proposal (as expected) or if the "victim" has a more than 50% of the vote, then the stalker attack cannot occur.
 
@@ -14,7 +14,7 @@ From this point on both the victim and the attacker are locked in a stalemate. T
 
 The attacker can only get something out of this if he can blackmail their victim by promising them a portion of the original ETH they were supposed to receive while keeping their own funds and a portion of the victim's ETH.
 
-A problem with any such proposal is that the victim has no reason to trust the attacker. The attacker would likely achieve nothing, apart from locking up their own funds along with their victim's funds in the new DAO. Furthermore the attacker must constantly check new proposals and vote them down to ensure the user does not try and get their tokens out. Check out the next 2 sections to see how to prevent the attack from happening and if it happens, how to solve it and rob the attacker. 
+A problem with any such proposal is that the victim has no reason to trust the attacker. The attacker would likely achieve nothing, apart from locking up their own funds along with their victim's funds in the new DAO. Furthermore the attacker must constantly check new proposals and vote them down to ensure the user does not try to split again to get their tokens out or pass a proposal that can rob the attacker.
 
 ##Prevention
 
