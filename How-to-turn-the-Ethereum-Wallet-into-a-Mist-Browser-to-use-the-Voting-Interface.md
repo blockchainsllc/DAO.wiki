@@ -1,5 +1,5 @@
 Guide for
-* [Windows](#Windows)
+* [Windows](#windows)
 * [Mac OS](#macos)
 
 ---
