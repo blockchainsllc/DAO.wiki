@@ -1,7 +1,7 @@
 Guide for
 * [Windows](#windows)
-    1. [Select Properties](#select properties)
-    1. [Change Mode](#change mode)
+    1. [Select Properties](#1-select-properties)
+    1. [Change Mode](#1-change-mode)
 * [Mac OS](#macos)
 
 ---
