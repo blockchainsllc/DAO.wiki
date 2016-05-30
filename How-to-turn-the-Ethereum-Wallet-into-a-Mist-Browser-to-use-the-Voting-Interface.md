@@ -1,6 +1,6 @@
 Guide for
 * [Windows](#Windows)
-* [Mac OS](#MacOS)
+* [Mac OS](#macos)
 
 ---
 
