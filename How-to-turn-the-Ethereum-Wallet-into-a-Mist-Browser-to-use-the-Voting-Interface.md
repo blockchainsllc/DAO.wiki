@@ -1,7 +1,5 @@
 Guide for
 * [Windows](#Windows)
-    1. [Properties](#1. Right click on your Ethereum Wallet icon and select properties)
-    1. [Mist Mode](### 2. In target box add `--mode mist`)
 * [MacOS](#MacOS)
 
 ---
