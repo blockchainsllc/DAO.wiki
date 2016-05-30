@@ -54,7 +54,5 @@ Congratulations, you voted. Now click "Got It" and continue to select other prop
 
 #MacOS
 
-to open mist with the Ethereum Wallet 0.7.4
-call it from the command line with `--mode mist`
+Step by step, coming soon, but in short you need to open mist with the Ethereum Wallet 0.7.4 from the command line with `--mode mist`
 
-screen shot
