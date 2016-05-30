@@ -1,4 +1,10 @@
-# In windows
+Guide for
+* [Windows](#Windows)
+* [MacOS](#MacOS)
+
+---
+
+# Windows
 
 ### 1. Right click on your Ethereum Wallet icon and select properties
 <img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/>
@@ -28,7 +34,7 @@ Note: You go to a test version by using http://vote.daohub.org/#T159fe90ac850c89
 ### 9. Well done, job done!
 <img src='https://ipfs.pics/ipfs/QmXU7FoQoTBCprjvkXTXewQQ927r6L6zbFBGLNcfx2FZzs'/>
 
-## On a mac 
+#Mac OS
 
 to open mist with the Ethereum Wallet 0.7.4
 call it from the command line with `--mode mist`
