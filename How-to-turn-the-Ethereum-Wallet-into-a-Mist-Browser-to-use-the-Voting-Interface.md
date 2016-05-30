@@ -1,6 +1,6 @@
 Guide for
 * [Windows](#Windows)
-** [select properties](### 1)
+
 * [MacOS](#MacOS)
 
 ---
