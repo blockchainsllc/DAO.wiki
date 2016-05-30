@@ -1,15 +1,19 @@
 Guide for
 * [Windows](#windows)
+    1. [Select Properties](#select properties)
+    1. [Change Mode](#change mode)
 * [Mac OS](#macos)
 
 ---
 
 # Windows
 
-### 1. Right click on your Ethereum Wallet icon and select properties
+### 1. Select Properties
+Right click on your Ethereum Wallet icon and select properties
 <img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/>
 
-### 2. In target box add `--mode mist`
+### 2. Change Mode
+In target box add `--mode mist`
 <img src='https://ipfs.pics/ipfs/QmSUKRYtJ8CDatDTfUQP7cjPB47qEj1fXqUDQn298HZrpb'/>
 
 ### 3. Start Mist and wait until it is in sync. Then select 'browse'
