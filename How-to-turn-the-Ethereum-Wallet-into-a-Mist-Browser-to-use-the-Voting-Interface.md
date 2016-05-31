@@ -1,5 +1,6 @@
 Guide for
 * [Windows](#windows)
+    1. [Create a shortcut](#0-create-a-shortcut)
     1. [Select Properties](#1-select-properties)
     1. [Change Mode](#2-change-mode)
     1. [Start Mist](#3-start-mist)
@@ -15,8 +16,13 @@ Guide for
 
 # Windows
 
+### 0. Create a shortcut
+Right click on your your wallet application and select, create Shortcut <br \>
+<img src='https://ipfs.pics/ipfs/QmTtURU4UeSA4wUtLe2cEYA53CEEPYyCWAKVMS23W71TgB'/>
+You can drag this to your desktop, or pin to task bar for quick launching.
+
 ### 1. Select Properties
-Right click on your Ethereum Wallet icon and select properties <br \>
+Right click on your new shortcut icon and select properties <br \>
 <img src='https://ipfs.pics/ipfs/QmcqsjHgES3KN1M27fUWbgbCo7RHyTJWwK5SP3eoNPqbZs'/>
 
 ### 2. Change Mode
