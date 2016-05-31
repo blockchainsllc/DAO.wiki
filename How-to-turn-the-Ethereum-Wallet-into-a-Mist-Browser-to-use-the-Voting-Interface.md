@@ -17,9 +17,9 @@ Guide for
 # Windows
 
 ### 1. Create a shortcut
-Right click on your your wallet application and select, create Shortcut <br \>
+Right click on your your wallet application and select, create Shortcut <br \><br \>
 <img src='https://ipfs.pics/ipfs/QmTtURU4UeSA4wUtLe2cEYA53CEEPYyCWAKVMS23W71TgB'/>
-You can drag this to your desktop, or pin to task bar for quick launching.
+You can drag this to your desktop, or pin to task bar for quick launching later.
 
 ### 2. Select Properties
 Right click on your new shortcut icon and select properties <br \>
