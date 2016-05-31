@@ -1,16 +1,16 @@
 Guide for
-* [Windows](#windows)
-    1.[Create a shortcut](#1-create-a-shortcut)
-    2.[Select Properties](#2-select-properties)
-    3.[Change Mode](#3-change-mode)
-    4.[Start Mist](#4-start-mist)
-    5.[Change Address](#5-change-address)
-    6.[Add DAPP](#6-add-dapp)
-    7.[Select account](#7-select-account)
-    8.[Vote](#8-vote)
-    9.[Enter password](#9-enter-password)
-    10.[All Done](#10-all-done)
-* [Mac OS](#macos)
+* [Windows](#windows)<br />
+    1.[Create a shortcut](#1-create-a-shortcut) <br />
+    2.[Select Properties](#2-select-properties)<br />
+    3.[Change Mode](#3-change-mode)<br />
+    4.[Start Mist](#4-start-mist)<br />
+    5.[Change Address](#5-change-address)<br />
+    6.[Add DAPP](#6-add-dapp)<br />
+    7.[Select account](#7-select-account)<br />
+    8.[Vote](#8-vote)<br />
+    9.[Enter password](#9-enter-password)<br />
+    10.[All Done](#10-all-done)<br />
+* [Mac OS](#macos)<br />
 
 ---
 
