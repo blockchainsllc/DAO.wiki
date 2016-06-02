@@ -1,10 +1,12 @@
-In order to increase the security of the DAO and improve the simplicity of the governance model when voting, the following rules for whitelisting addresses have been suggested and will be implemented as part of the Proposal Framework:
+In order to increase the security of The DAO and improve the simplicity of the governance model when voting, the following rules for whitelisting addresses have been suggested and will be implemented as part of the Proposal Framework:
 
-1. Only whitelist addresses after a successful pre-vote. The pre-vote must reach at least 10% yes-votes and have majority support (the "min pre-vote quorum" may be adjusted after gaining some experience).
-2. Simple wallet or account addresses are prohibited, addresses must be contracts.
-3. Proposal contracts have to only accept payment from the DAO once, and exclusively for a fixed amount.
-4. Proposal contracts have to allow for the return of all remaining ETH to the DAO upon request.
-5. No payouts to the Contractor for 3 weeks after the proposal is accepted.
+1. All Proposals include a pre-vote. The pre-vote must reach at least 10% yes-votes and have majority support (the "min pre-vote quorum" may be adjusted after gaining some experience).
+2. Simple wallet or account addresses are prohibited, Proposals must be smart contracts.
+3. Proposals only accept payment from The DAO once and exclusively, for a fixed amount.
+4. Proposal contracts allow for the return of all remaining ETH to the DAO upon request.
+5. All payouts to the Contractor start 3 weeks after the Proposal is accepted.
+
+[View the Proposal Framework solidity code here](https://github.com/slockit/DAO/blob/master/PFOffer.sol)
 
 **Reasoning:**
  
