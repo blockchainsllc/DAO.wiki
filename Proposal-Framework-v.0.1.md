@@ -6,7 +6,7 @@ In order to increase the security of the DAO and improve the simplicity of the g
 4. Proposal contracts have to allow for the return of all remaining ETH to the DAO upon request.
 5. No payouts to the Contractor for 3 weeks after the proposal is accepted.
 
-Reasoning:
+**Reasoning:**
  
 1. The pre-vote has no inherent "yes bias" in the voting, since no ether are spent, only yes votes count in the quorum, and token holders who want to split in the case the proposal would be accepted (in the second voting round) have the chance to leave the DAO before this happens. Furthermore it reduces the workload of the Curators, since they only need to verify and identify proposals who are significant enough to reach a quorum in a pre-vote. Also the so called ambush attack, where the outcome of a voting is changed within the last second of the voting period, is mitigated since the outcome of the first vote can be corrected in the second round (the real proposal).
 
@@ -17,3 +17,6 @@ Reasoning:
 4. The DAO should be able to "fire" the Contractor and collect the funds that have yet to be spent in the smart contract.
 
 5. The payout delay of 3 weeks, is an extra fall back mechanism that gives a chance for a third correcting voting round if needed to return the remaining ether before it got spent.
+
+
+**Note:** This Proposal Framework is not a requirement to be whitelisted but simply one way of designing a proposal contract.
