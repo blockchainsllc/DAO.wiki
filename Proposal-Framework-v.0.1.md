@@ -19,4 +19,4 @@ In order to increase the security of the DAO and improve the simplicity of the g
 5. The payout delay of 3 weeks, is an extra fall back mechanism that gives a chance for a third correcting voting round if needed to return the remaining ether before it got spent.
 
 
-**Note:** This Proposal Framework is not a requirement to be whitelisted but simply one way of designing a proposal contract.
+**Note:** This Proposal Framework is not a requirement to be whitelisted but simply one way of designing a proposal contract, alternative ways of implementing similar features are possible. 
