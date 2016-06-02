@@ -61,6 +61,6 @@ Congratulations, you voted. Now click "Got It" and continue to select other prop
 #MacOS
 Just `cd` and go to Downloads folder in case you just updated Mist and forgot to move it in Applications folder.<br \>
 `Ethereum-Wallet.app/Contents/MacOS/Electron --mode mist` should bring the Mist Browser GUI.<br \>
-<img src='https://ipfs.pics/QmYfFp9GAnTQN7sYBjARzzNwoQWKghEcfZ3jXa7ickCEZ4'/>
+<img src='https://ipfs.pics/ipfs/QmYfFp9GAnTQN7sYBjARzzNwoQWKghEcfZ3jXa7ickCEZ4'/>
 
 Tested on Ethereum Wallet 0.7.4 under OS X El Capitan 10.11.5
