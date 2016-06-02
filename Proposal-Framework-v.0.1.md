@@ -13,7 +13,7 @@ The pre-vote must reach at least 10% yes-votes.
 
 Reasoning:
 
-1. Please add reasoning for Simple wallet or account addresses are prohibited, addresses must be contracts here. 
+1. Addresses must be contracts and not user addresses so that the rules of the business contract between the contractor and the DAO can be codified and made sure to be followed to the letter. The DAO can not trust that an individual will deliver the work after the payment.
 
 2. The pre-vote has no inherent "yes bias" in the voting, since no ether are spent, and token holders who want to split in the case the proposal would be accepted (in the second voting round) have the chance to leave the DAO before this happens. Furthermore it reduces the workload of the Curators, since they only need to verify and identify proposals who are significant enough to reach a quorum in a pre-vote. Also the so called ambush attack, where the outcome of a voting is changed within the last second of the voting period, is mitigated since the outcome of the first vote can be corrected in the second round (the real proposal).
 
