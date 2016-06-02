@@ -1,22 +1,19 @@
-In order to increase the security of the DAO and improve the simplicity of the government model when voting, the following rules for whitelisting addresses have been suggested by some of the Curators:
+In order to increase the security of the DAO and improve the simplicity of the governance model when voting, the following rules for whitelisting addresses have been suggested and will be implemented as part of the Proposal Framework:
 
-* Only whitelist addresses after a successful pre-vote
-
-The pre-vote must reach at least 10% yes-votes.
-(the "min pre-vote quorum" may be adjusted after gaining some experience)
-
-* The address itself must fulfill the following requirements:
- 1. Simple wallet or account addresses are prohibited, addresses must be contracts.
- 2. Proposal contracts have to only accept payment from the DAO once, and exclusively for a fixed amount.
- 3. Proposal contracts have to allow for the return of all remaining ETH to the DAO upon request. In other words, the DAO should be able to "fire" the Contractor and collect the funds that have yet to be spent in the smart contract.
- 4. No payouts to the Contractor within the first 3 weeks
+1. Only whitelist addresses after a successful pre-vote. The pre-vote must reach at least 10% yes-votes (the "min pre-vote quorum" may be adjusted after gaining some experience).
+2. Simple wallet or account addresses are prohibited, addresses must be contracts.
+3. Proposal contracts have to only accept payment from the DAO once, and exclusively for a fixed amount.
+4. Proposal contracts have to allow for the return of all remaining ETH to the DAO upon request.
+5. No payouts to the Contractor for 3 weeks after the proposal is accepted.
 
 Reasoning:
+ 
+1. The pre-vote has no inherent "yes bias" in the voting, since no ether are spent, and token holders who want to split in the case the proposal would be accepted (in the second voting round) have the chance to leave the DAO before this happens. Furthermore it reduces the workload of the Curators, since they only need to verify and identify proposals who are significant enough to reach a quorum in a pre-vote. Also the so called ambush attack, where the outcome of a voting is changed within the last second of the voting period, is mitigated since the outcome of the first vote can be corrected in the second round (the real proposal).
 
-1. Addresses must be contracts and not user addresses so that the rules of the business contract between the contractor and the DAO can be codified and made sure to be followed to the letter. The DAO can not trust that an individual will deliver the work after the payment.
+2. Addresses must be contracts and not user addresses so that the rules of the business contract between the contractor and the DAO can be codified and made sure to be followed to the letter. The DAO can not trust that an individual will deliver the work after the payment.
 
-2. The pre-vote has no inherent "yes bias" in the voting, since no ether are spent, and token holders who want to split in the case the proposal would be accepted (in the second voting round) have the chance to leave the DAO before this happens. Furthermore it reduces the workload of the Curators, since they only need to verify and identify proposals who are significant enough to reach a quorum in a pre-vote. Also the so called ambush attack, where the outcome of a voting is changed within the last second of the voting period, is mitigated since the outcome of the first vote can be corrected in the second round (the real proposal).
+3. The rule to only accept payments once, and only for a fixed amount, makes it impossible to misuse a contract to regenerate reward tokens to dilute the reward tokens of split DAOs.
 
-3. The payout delay of 3 weeks, is an extra fall back mechanism that gives a chance for a third correcting voting round if needed to return the remaining ether before it got spent.
+4. The DAO should be able to "fire" the Contractor and collect the funds that have yet to be spent in the smart contract.
 
-4. The rule to only accept payments once, and only for a fixed amount, makes it impossible to misuse a contract to regenerate reward tokens to dilute the reward tokens of split DAOs.
+5. The payout delay of 3 weeks, is an extra fall back mechanism that gives a chance for a third correcting voting round if needed to return the remaining ether before it got spent.
