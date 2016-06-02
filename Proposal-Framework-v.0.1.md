@@ -1,4 +1,4 @@
-In order to increase the security of the DAO, and to improve the simplicity of the government model when voting, the following rules for whitelisting addresses are suggested to the curators:
+In order to increase the security of the DAO and improve the simplicity of the government model when voting, the following rules for whitelisting addresses have been suggested by some of the Curators:
 
 * only whitelist addresses after a successful pre-vote
 
