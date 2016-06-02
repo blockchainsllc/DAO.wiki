@@ -14,5 +14,7 @@ The pre-vote must reach at least 10% yes-votes.
 Reasoning:
 
 The pre-vote has no inherent "yes bias" in the voting, since no ether are spent, and token holders who want to split in the case the proposal would be accepted (in the second voting round) have the chance to leave the DAO before this happens. Furthermore it reduces the workload of the Curators, since they only need to verify and identify proposals who are significant enough to reach a quorum in a pre-vote. Also the so called ambush attack, where the outcome of a voting is changed within the last second of the voting period, is mitigated since the outcome of the first vote can be corrected in the second round (the real proposal).
+
 The payout delay of 3 weeks, is an extra fall back mechanism that gives a chance for a third correcting voting round if needed to return the remaining ether before it got spent.
+
 The rule to only accept payments once, and only for a fixed amount, makes it impossible to misuse a contract to regenerate reward tokens to dilute the reward tokens of split DAOs.
