@@ -1,6 +1,6 @@
 In order to increase the security of the DAO and improve the simplicity of the governance model when voting, the following rules for whitelisting addresses have been suggested and will be implemented as part of the Proposal Framework:
 
-1. Only whitelist addresses after a successful pre-vote. The pre-vote must reach at least 10% yes-votes (the "min pre-vote quorum" may be adjusted after gaining some experience).
+1. Only whitelist addresses after a successful pre-vote. The pre-vote must reach at least 10% yes-votes and have majority support (the "min pre-vote quorum" may be adjusted after gaining some experience).
 2. Simple wallet or account addresses are prohibited, addresses must be contracts.
 3. Proposal contracts have to only accept payment from the DAO once, and exclusively for a fixed amount.
 4. Proposal contracts have to allow for the return of all remaining ETH to the DAO upon request.
