@@ -6,7 +6,7 @@ In order to increase the security of The DAO and improve the simplicity of the g
 4. Proposal contracts allow for the return of all remaining ETH to the DAO upon request.
 5. All payouts to the Contractor start 3 weeks after the Proposal is accepted.
 
-[View the Proposal Framework solidity code here](https://github.com/slockit/DAO/blob/master/PFOffer.sol)
+[View the Proposal Framework's Solidity code here](https://github.com/slockit/DAO/blob/master/PFOffer.sol)
 
 **Reasoning:**
  
