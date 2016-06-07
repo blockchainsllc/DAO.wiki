@@ -73,7 +73,7 @@ Below you can see an example call where `prop_id` is the generated proposal ID f
 pfoffer.watchProposal.sendTransaction(prop_id, {from:contractor, gas: 400000});
 ```
 
-### Protecting from last minute yes votes.
+### Protecting from last minute yes votes
 
 One of the problems that the proposal framework wants to solve is the last minute yes votes. A proposal that has no chance of passing and everybody ignores it because they all believe it will just never reach quorum can be passed at the very end of the voting period by a lot of surprise yes votes.
 
