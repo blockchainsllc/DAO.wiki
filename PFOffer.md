@@ -64,3 +64,25 @@ dao.newProposal.sendTransaction(
         gas: 1000000
     });
 ```
+
+### Calling `watchProposal()` on the PFOffer
+
+At this point the proposal is up for voting and has a corresponding proposal ID. It is now the responsibility of the contractor to call `watchProposal()` in order to set the correct proposal ID that corresponds to his contract. The community should check that this is done correctly.
+
+Below you can see an example call where `prop_id` is the generated proposal ID for the proposal, and `pfoffer` is the deployed contract instance.
+
+```js
+pfoffer.watchProposal.sendTransaction(prop_id, {from:contractor, gas: 400000});
+```
+
+### Protecting from last minute yes votes.
+
+One of the problems that the proposal framework wants to solve is the last minute yes votes. A proposal that has no chance of passing and everybody ignores it because they all believe it will just never reach quorum can be passed at the very end of the voting period by a lot of surprise yes votes.
+
+The way with which PFOffer protects against this is by allowing anybody to call the `checkVoteStatus()` on the PFOffer contract. That function will check that the voting has reached a particular quorum (number still under debate, it's set to 15% at the current version) and is X (number still under debate, it's set at 2 in the current version) days before the voting deadline.
+
+Anyone can call this function. The contractor is **highly** incentivized to call it though since if this function does not succeed his proposal will not pass.
+
+```js
+pfoffer.checkVoteStatus.sendTransaction({from: contractor, gas: 400000});
+```
