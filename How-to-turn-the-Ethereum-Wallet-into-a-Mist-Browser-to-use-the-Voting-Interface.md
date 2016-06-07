@@ -27,6 +27,7 @@ Right click on your new shortcut icon and select properties <br \>
 
 ### 3. Change Mode
 In target box add `--mode mist` to the end of the 'target' <br \>
+Example: "C:\Program Files\Ethereum-Wallet-win64-0-7-4\Ethereum-Wallet.exe" --mode mist <br \>
 <img src='https://ipfs.pics/ipfs/QmSUKRYtJ8CDatDTfUQP7cjPB47qEj1fXqUDQn298HZrpb'/>
 
 ### 4. Start Mist
