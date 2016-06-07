@@ -43,7 +43,7 @@ var _offerContract = offerContract.new(
 ```
 ### Addition to the whitelist
 
-After the contract is deployed, the community will have to verify it to see that it does indeed do what it claims and that it follows `PFOffer`. Once that is done the curators will have to whitelist the contract.
+After the contract is deployed, the community will have to verify it to see that it does indeed do what it claims and that it indeed a properly deployed instance of `PFOffer`. Once that is done the curators will have to whitelist the contract.
 
 ### Proposal Creation
 
