@@ -86,3 +86,51 @@ Anyone can call this function. The contractor is **highly** incentivized to call
 ```js
 pfoffer.checkVoteStatus.sendTransaction({from: contractor, gas: 400000});
 ```
+
+
+### Vote Results and Proposal Execution
+
+If the contractor's proposal gets:
+1) yea > nay && sufficient quorum
+2) `checkVoteStatus()` call was succesfull
+
+Then the proposal will pass at the end of the debate period. At that point anyone can execute it. In the example below `prop_id` is the ID of the proposal.
+
+```js
+dao.executeProposal.sendTransaction(
+    prop_id,
+    "0x2ca15122"
+    {from: contractor, gas: 400000}
+);
+```
+
+At this point the proposal will have been approved by the DAO and the total costs will be transferred to the Offer Contract.
+
+### Payout Freeze Period
+
+The PFOffer contract has a 3 week payout freeze period as an extra protection against surprise proposals being passed at the last minute and as a way to allow the DAO a second chance to change its mind before any money is actually spent.
+
+Within the first week the DAO can cancel the contract without losing anytime by makign a proposal to call `returnRemainingEther()` on the PFOffer contract. If that proposal is voted, passed and executed then the `PFOffer` contract is canceled and all unspent money is sent back to the DAO.
+
+### Initial Payment
+
+If the contractor survives the payout freeze period then he can claim the initial costs. That is done by calling `getOneTimePayment()`. Anyone can call this function, but the end result is the same. The initial payment is sent to the contractor.
+
+```js
+    pfoffer.getOneTimePayment.sendTransaction({from: contractor, gas: 500000});
+```
+
+### Daily Payments - Business as usual
+
+From this point on the contractor can be withdrawing payments at the agreed burning rate.
+```js
+    pfoffer.getDailyPayment.sendTransaction({from: contractor, gas: 100000});
+```
+
+## Conclusion
+
+We saw a general workflow description of how to use a contract deployed using PFOffer. An important thing to note is that at any point in time the DAO can make a proposal to cancel the contract and return remaining ether just as was seen in the [relevant](#Payout_Freeze_Period) section.
+
+This was a general overview of the workings of PFOffer.sol. This wiki entry may eventually get outdated so the actual [contract code](https://github.com/slockit/DAO/blob/master/PFOffer.sol) should always be the master reference.
+
+
