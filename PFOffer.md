@@ -93,8 +93,8 @@ pfoffer.checkVoteStatus.sendTransaction({from: contractor, gas: 400000});
 ### Vote Results and Proposal Execution
 
 If the contractor's proposal gets:
-1) yea > nay && sufficient quorum
-2) `checkVoteStatus()` call was succesfull
+1. yea > nay && sufficient quorum
+2. `checkVoteStatus()` call was succesfull
 
 Then the proposal will pass at the end of the debate period. At that point anyone can execute it. In the example below `prop_id` is the ID of the proposal.
 
