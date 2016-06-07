@@ -93,6 +93,7 @@ pfoffer.checkVoteStatus.sendTransaction({from: contractor, gas: 400000});
 ### Vote Results and Proposal Execution
 
 If the contractor's proposal gets:
+
 1. yea > nay && sufficient quorum
 2. `checkVoteStatus()` call was succesfull
 
