@@ -132,8 +132,8 @@ From this point on the contractor can be withdrawing payments at the agreed burn
 
 ## Conclusion
 
-We saw a general workflow description of how to use a contract deployed using PFOffer. An important thing to note is that at any point in time the DAO can make a proposal to cancel the contract and return remaining ether just as was seen in the [relevant](#Payout_Freeze_Period) section.
+We saw a general workflow description of how to use a contract deployed using PFOffer. An important thing to note is that at any point in time the DAO can make a proposal to cancel the contract and return remaining ether just as was seen in the [relevant](#payout-freeze-period) section.
 
-This was a general overview of the workings of PFOffer.sol. This wiki entry may eventually get outdated so the actual [contract code](https://github.com/slockit/DAO/blob/master/PFOffer.sol) should always be the master reference.
+This wiki entry may eventually get outdated so the actual [contract code](https://github.com/slockit/DAO/blob/master/PFOffer.sol) should always be the master reference.
 
 
