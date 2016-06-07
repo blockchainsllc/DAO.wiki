@@ -113,7 +113,7 @@ At this point the proposal will have been approved by the DAO and the total cost
 
 The PFOffer contract has a 3 week payout freeze period as an extra protection against surprise proposals being passed at the last minute and as a way to allow the DAO a second chance to change its mind before any money is actually spent.
 
-Within the first week the DAO can cancel the contract without losing anytime by makign a proposal to call `returnRemainingEther()` on the PFOffer contract. If that proposal is voted, passed and executed then the `PFOffer` contract is canceled and all unspent money is sent back to the DAO.
+Within the first week the DAO can cancel the contract without losing any money by making a proposal to call `returnRemainingEther()` on the PFOffer contract. If that proposal is voted, passed and executed then the `PFOffer` contract is canceled and all unspent money is sent back to the DAO.
 
 ### Initial Payment
 
