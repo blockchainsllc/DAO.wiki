@@ -1,5 +1,3 @@
-# Using the PFOffer contract
-
 ## Intro
 
 The [PFOffer](https://github.com/slockit/DAO/blob/master/PFOffer.sol) contract is a sample impementation of a Contract that follows the [Proposal Framework](https://github.com/slockit/DAO/wiki/Proposal-Framework-v.0.1) and is intended as a hard requirement for any proposals that want to get whitelisted for the DAO v1.0 contract.
