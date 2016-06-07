@@ -81,7 +81,9 @@ One of the problems that the proposal framework wants to solve is the last minut
 
 The way with which PFOffer protects against this is by allowing anybody to call the `checkVoteStatus()` on the PFOffer contract. That function will check that the voting has reached a particular quorum (number still under debate, it's set to 15% at the current version) and is X (number still under debate, it's set at 2 in the current version) days before the voting deadline.
 
-Anyone can call this function. The contractor is **highly** incentivized to call it though since if this function does not succeed his proposal will not pass.
+This way we can confirm that the vote has reached a positive outcome with sufficient quorum, enough days before the deadline, thus avoiding surprise votes occuring only at the end of the voting period.
+
+Anyone can call this function. The contractor is **highly** incentivized to call it though since if this function does not succeed his proposal will not be signed.
 
 ```js
 pfoffer.checkVoteStatus.sendTransaction({from: contractor, gas: 400000});
