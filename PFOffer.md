@@ -41,5 +41,26 @@ var _offerContract = offerContract.new(
         }
     });
 ```
+### Addition to the whitelist
+
+After the contract is deployed, the community will have to verify it to see that it does indeed do what it claims and that it follows `PFOffer`. Once that is done the curators will have to whitelist the contract.
 
 ### Proposal Creation
+
+After the contract is whitelisted, the contractor can now create a new Proposal to get their PFOffer signed.
+An example call can be seen below. 
+
+```js
+dao.newProposal.sendTransaction(
+    pfoffer.address,
+    web3.toWei(50, "ether"), // this is the total costs of the offer
+    "PFOffer contract description will go in this string",
+    "0x2ca15122", // transaction bytecode to call sign() on PFOffer
+    2 weeks, // proposal debate period
+    false, // no, this is not a split
+    {
+        from: contractor,
+        value: web3.toWei(20, "ether"), // this is the proposal deposit
+        gas: 1000000
+    });
+```
