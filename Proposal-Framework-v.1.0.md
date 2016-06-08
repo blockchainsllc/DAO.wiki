@@ -1,6 +1,6 @@
 In order to increase the security of The DAO and improve its governance model with regards to voting, the following rules for whitelisting addresses are suggested to the Curators. Only smart contracts that adhere to this Proposal Framework should be accepted.
 
-1. Proposals must allow a grace period allowing for splitting, by throwing an exception if executed during the first 3 days after the voting deadline of the proposal
+1. Proposals must allow a grace period for splitting, by throwing an exception if executed during the first 3 days after the voting deadline of the proposal.
 
 2. Proposals have to check whether they have reached a quorum of 20% yes votes and a majority support 2 days before the voting deadline. If not, they should throw when executed.
 
