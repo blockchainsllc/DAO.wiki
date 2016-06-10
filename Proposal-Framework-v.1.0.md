@@ -6,7 +6,7 @@ In order to increase the security of The DAO and improve its governance model wi
 
 3. To prevent the possibility of double spending, Proposals must accept payment from The DAO once and exclusively, for a fixed amount. Note - this is one time payment to the Proposal, not a one time payment to the Contractor itself. The Proposal code could still disburse the funds to the Contractor on a monthly or daily basis.
 
-4. (optional) Proposals must delay any payouts to the Contractor for the first 18 days while allowing the DAO to get the ether back from the Proposal.
+4. (optional) Proposals must delay any payouts to the Contractor for the first 18 days during which the DAO should be able to get all ether back from the Proposal.
 
 
 [View the Proposal Framework's Solidity code here](https://github.com/slockit/DAO/blob/master/PFOffer.sol)
