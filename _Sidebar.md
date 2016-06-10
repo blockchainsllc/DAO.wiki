@@ -10,5 +10,5 @@
 - [DAO Splits](How-to-split-the-DAO)
 - [Why Stalking Solo Splitters Makes No Sense](Why-The-Stalker-attack-is-a-non-issue)
 - [Turn the Ethereum Wallet into a Mist Browser to Vote](How-to-turn-the-Ethereum-Wallet-into-a-Mist-Browser-to-use-the-Voting-Interface)
-- [Proposal Framework Explanation](Proposal-Framework-v.0.1)
+- [Proposal Framework Explanation](Proposal-Framework-v.1.0)
 - [PFOffer Workflow](PFOffer-Workflow)
