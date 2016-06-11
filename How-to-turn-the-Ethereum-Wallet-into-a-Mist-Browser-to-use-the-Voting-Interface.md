@@ -12,6 +12,9 @@ Guide for
     10.[All Done](#10-all-done)<br />
 * [Ubuntu](#ubuntu)<br />
     1.[Launch command window](#1-launch-command-window)<br />
+    2.[Change directory](#2-change-directory)<br />
+    3.[Start Ethereum with mist mode](#3-start-ethereum-with-mist-mode)<br />
+    4.[Wait for Ethereum to sync](#4-wait-for-ethereum-to-sync)<br />
     5.[Change Address](#5-change-address)<br />
     6.[Add DAPP](#6-add-dapp)<br />
     7.[Select account](#7-select-account)<br />
@@ -78,13 +81,15 @@ Hold in 'Control' + 'Alt' and press 'T'
 
 ### 2. Change directory
 Change directory to where you installed ethereum. For me this is
-cd ethereum/Ethereum-Wallet-linux64-0-7-4/
+    cd ethereum/Ethereum-Wallet-linux64-0-7-4/
 <img src='https://ipfs.pics/ipfs/QmbK5vVcymVTr66hooqhdvNK5UkTYEb7ooHDh996k3WFW6'/>
 
 ### 3. Start Ethereum with mist mode
 type 
-'./Ethereum-Wallet --mode mist'
+    ./Ethereum-Wallet --mode mist
 <img src='https://ipfs.pics/ipfs/QmcwEf9fhm6Q23vvmG6wVfh67zUtCz78Qw1bH9WjWZY9WE'/>
+
+### 4. Wait for Ethereum to sync
 
 ### 5. Change Address
 Select the address bar and enter in `https://vote.daohub.org/`<br \>
