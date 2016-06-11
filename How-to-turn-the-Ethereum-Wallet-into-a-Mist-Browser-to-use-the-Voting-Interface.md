@@ -11,6 +11,7 @@ Guide for
     9.[Enter password](#9-enter-password)<br />
     10.[All Done](#10-all-done)<br />
 * [Ubuntu](#ubuntu)<br />
+    1.[Launch command window](#1-launch-command-window)<br />
     5.[Change Address](#5-change-address)<br />
     6.[Add DAPP](#6-add-dapp)<br />
     7.[Select account](#7-select-account)<br />
@@ -71,6 +72,9 @@ Congratulations, you voted. Now click "Got It" and continue to select other prop
 <img src='https://ipfs.pics/ipfs/QmXU7FoQoTBCprjvkXTXewQQ927r6L6zbFBGLNcfx2FZzs'/>
 
 #Ubuntu
+### 5. Launch command window
+Hold in 'Control' + 'Alt' and press 'T'
+
 
 ### 5. Change Address
 Select the address bar and enter in `https://vote.daohub.org/`<br \>
