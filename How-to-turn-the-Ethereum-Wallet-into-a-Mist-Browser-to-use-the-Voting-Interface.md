@@ -8,14 +8,14 @@ Guide for
 * [Mac OS](#macos)<br />
     5.[Common Steps](#5-common)<br />
 * [Ubuntu](#ubuntu)<br />
-
-* Common steps
+* [Common steps] (#common-steps)<br />
     5.[Change Address](#5-change-address)<br />
     6.[Add DAPP](#6-add-dapp)<br />
     7.[Select account](#7-select-account)<br />
     8.[Vote](#8-vote)<br />
     9.[Enter password](#9-enter-password)<br />
     10.[All Done](#10-all-done)<br />
+
 ---
 
 # Windows
@@ -69,3 +69,7 @@ Just `cd` and go to Downloads folder in case you just updated Mist and forgot to
 <img src='https://ipfs.pics/ipfs/QmYfFp9GAnTQN7sYBjARzzNwoQWKghEcfZ3jXa7ickCEZ4'/>
 
 Tested on Ethereum Wallet 0.7.4 under OS X El Capitan 10.11.5
+
+#Ubuntu
+
+#Common Steps
