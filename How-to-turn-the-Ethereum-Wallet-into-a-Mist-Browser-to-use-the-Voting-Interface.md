@@ -80,12 +80,12 @@ Hold in 'Control' + 'Alt' and press 'T'
 <img src='https://ipfs.pics/ipfs/QmYGmG2XzMH7LEBKzbVNXmD5Zvxxbcf8mV7te82WtCx7MT'/>
 
 ### 2. Change directory
-Change directory to where you installed ethereum. For me this is
+Change directory to where you installed ethereum. For me this is<br \>
     cd ethereum/Ethereum-Wallet-linux64-0-7-4/
 <img src='https://ipfs.pics/ipfs/QmbK5vVcymVTr66hooqhdvNK5UkTYEb7ooHDh996k3WFW6'/>
 
 ### 3. Start Ethereum with mist mode
-type 
+type <br \>
     ./Ethereum-Wallet --mode mist
 <img src='https://ipfs.pics/ipfs/QmcwEf9fhm6Q23vvmG6wVfh67zUtCz78Qw1bH9WjWZY9WE'/>
 
