@@ -72,9 +72,19 @@ Congratulations, you voted. Now click "Got It" and continue to select other prop
 <img src='https://ipfs.pics/ipfs/QmXU7FoQoTBCprjvkXTXewQQ927r6L6zbFBGLNcfx2FZzs'/>
 
 #Ubuntu
-### 5. Launch command window
+### 1. Launch command window
 Hold in 'Control' + 'Alt' and press 'T'
+<img src='https://ipfs.pics/ipfs/QmYGmG2XzMH7LEBKzbVNXmD5Zvxxbcf8mV7te82WtCx7MT'/>
 
+### 2. Change directory
+Change directory to where you installed ethereum. For me this is
+cd ethereum/Ethereum-Wallet-linux64-0-7-4/
+<img src='https://ipfs.pics/ipfs/QmbK5vVcymVTr66hooqhdvNK5UkTYEb7ooHDh996k3WFW6'/>
+
+### 3. Start Ethereum with mist mode
+type 
+'./Ethereum-Wallet --mode mist'
+<img src='https://ipfs.pics/ipfs/QmcwEf9fhm6Q23vvmG6wVfh67zUtCz78Qw1bH9WjWZY9WE'/>
 
 ### 5. Change Address
 Select the address bar and enter in `https://vote.daohub.org/`<br \>
