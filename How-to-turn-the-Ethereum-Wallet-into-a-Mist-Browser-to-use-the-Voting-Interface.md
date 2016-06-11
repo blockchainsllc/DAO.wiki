@@ -22,8 +22,7 @@ Guide for
     9.[Enter password](#9-enter-password)<br />
     10.[All Done](#10-all-done)<br />
 * [Mac OS](#macos)<br />
-    5.[Common Steps](#5-common)<br />
-
+   
 
 
 
