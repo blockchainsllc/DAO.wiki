@@ -90,6 +90,8 @@ type
 <img src='https://ipfs.pics/ipfs/QmcwEf9fhm6Q23vvmG6wVfh67zUtCz78Qw1bH9WjWZY9WE'/>
 
 ### 4. Wait for Ethereum to sync
+Start Mist and wait until it is in sync. Then select 'browse' button<br \>
+<img src='https://ipfs.pics/ipfs/QmVUqp3AMqVLy33o33dn8WF4j9t9sXSanV2aTRwD2f8BeF'/>
 
 ### 5. Change Address
 Select the address bar and enter in `https://vote.daohub.org/`<br \>
