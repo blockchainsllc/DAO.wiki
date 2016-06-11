@@ -4,14 +4,18 @@ Guide for
     2.[Select Properties](#2-select-properties)<br />
     3.[Change Mode](#3-change-mode)<br />
     4.[Start Mist](#4-start-mist)<br />
+    5.[Common Steps](#5-common)<br />
+* [Mac OS](#macos)<br />
+    5.[Common Steps](#5-common)<br />
+* [Ubuntu](#ubuntu)<br />
+
+* Common steps
     5.[Change Address](#5-change-address)<br />
     6.[Add DAPP](#6-add-dapp)<br />
     7.[Select account](#7-select-account)<br />
     8.[Vote](#8-vote)<br />
     9.[Enter password](#9-enter-password)<br />
     10.[All Done](#10-all-done)<br />
-* [Mac OS](#macos)<br />
-
 ---
 
 # Windows
