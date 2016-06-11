@@ -25,7 +25,7 @@ In order to increase the security of The DAO and improve its governance model wi
 
 ### Alternative: Pre-vote
 
-A 'pre-vote' is allowed to replace requirement 1).
+A 'pre-vote' is allowed to replace requirement 2).
 
 As part of this mechanism, no Proposal will be added to the whitelist unless the DAO Token Holders have supported an initial, informal 'pre-vote' with a 15% yes votes as the minimal quorum to be reached, alongside majority support.
 
