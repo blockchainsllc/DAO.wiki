@@ -10,7 +10,7 @@ A DAO Improvement Request can contain as many sections as the author wants but s
 2. **Problem Description** Where the Problem that the DIR is addressing is described in detail.
 3. **Proposed Solution** Where the author outlines his solution to the problem and the 
  
-For inspiration and ideas on how you can structure a DAO Improvement Request one can always have a look at how this is already being done in the Python Language with [Python Enchancement Proposals](https://www.python.org/dev/peps/pep-0101/) or in Bitcoin with [Bitcoing Improvement Proposals](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki).
+For inspiration and ideas on how to structure a DAO Improvement Request one can always have a look at how this is already being done in the Python Language with [Python Enchancement Proposals](https://www.python.org/dev/peps/pep-0101/) or in Bitcoin with [Bitcoin Improvement Proposals](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki).
 
 ##The Lifetime of a DAO Improvement Request
 
