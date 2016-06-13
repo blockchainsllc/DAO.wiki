@@ -12,3 +12,4 @@
 - [Turn the Ethereum Wallet into a Mist Browser to Vote](How-to-turn-the-Ethereum-Wallet-into-a-Mist-Browser-to-use-the-Voting-Interface)
 - [Proposal Framework Explanation](Proposal-Framework-v.1.0)
 - [PFOffer Workflow](PFOffer-Workflow)
+- [DAO-Improvement-Requests](DAO-Improvement-Requests)
