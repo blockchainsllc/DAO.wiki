@@ -18,3 +18,7 @@ A DAO Improvement Request can contain as many sections as the author wants but s
 4. If on the other hand work on the issue is to begin then the issue is tagged with the [DIR-InProgress](https://github.com/slockit/DAO/labels/DAOImprovementRequest_InProgress) label. At the same time the target DAO version for deployment of this enhancement is decided and the DIR is added to a version milestone. Also a link to the PR/PRs that are working on the issue are added to keep track of the implementation's progress. All changes to the original post that describes the proposal have to be added to the Changelog so that reviewers can keep track of them.
 5. When all PRs are finished and merged to develop and accepted by all then the issue is tagged with the [DIR-Implemented](https://github.com/slockit/DAO/labels/DAOImprovementRequest_Implemented) label.
 6. When the DAO upgrades to a new version that contains the implemented solution to the DIR the issue is tagged with the final state label, [DIR-Deployed](https://github.com/slockit/DAO/labels/DAOImprovementRequest_Deployed)
+
+## Example
+
+An example DAO Improvement Request can be seen [here](https://github.com/slockit/DAO/issues/235) where both the problem and its solution are described along with a link to a PR that implements it.
