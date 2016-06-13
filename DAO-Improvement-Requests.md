@@ -23,5 +23,5 @@ For inspiration and ideas on how to structure a DAO Improvement Request one can 
 
 ## Example
 
-An example DAO Improvement Request can be seen [here](https://github.com/slockit/DAO/issues/235) where both the problem and its solution are described along with a link to a PR that implements it.
+An example DAO Improvement Request can be seen [here](https://github.com/slockit/DAO/issues/163) where both the problem and its solution are described along with a link to a PR that implements it.
 
