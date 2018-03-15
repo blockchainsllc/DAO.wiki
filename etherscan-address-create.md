@@ -1,0 +1,1 @@
+how to generate new address etherscan
