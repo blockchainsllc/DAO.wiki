@@ -4,7 +4,7 @@ Main Author: Jordi Baylina
 
 ![](https://cdn-images-1.medium.com/max/800/1*F3tOaoPB_dhIdkGYCGaYXQ.png)
 
-## Introduction
+## Introduction
 
 I wrote this guide after spending lots of hours trying to understand the DAO accounting system. Hope that this guide helps anyone that’s studying the DAO contract at [https://github.com/slockit/DAO](https://github.com/slockit/DAO) or simply wants a deeper understanding of how the accounting is carried inside the DAO contract.
 
@@ -44,7 +44,7 @@ The ether inside the DAO can reside in the main contract or in some child contra
 
 A managed account is a different contract than the main DAO contract but is controlled absolutely from the main DAO contract. That means that only the DAO contract can pay money out from a Managed Account.
 
-### The DAO Main Account (0xbb9bc244d798123fde783fcc1c72d3bb8c189413 )
+### The DAO Main Account (0xbb9bc244d798123fde783fcc1c72d3bb8c189413)
 
 Like any other contract, the DAO contract can hold ether by itself. This is the default place where ether resides.
 
@@ -56,7 +56,7 @@ During the Creation phase, the price of the DAO Token is not static. At the begi
 
 ![](https://cdn-images-1.medium.com/max/1600/0*Ucl1ptLiBmGOVjmA.)
 
-There is a simple attack that consists of buying tokens at price 1 and then splittin immediately after the creation process ends. In this case, the attacker would get more than 1Ξ for each Ξ invested if there are people buying Ð at more than 1Ξ/100Ð.
+There is a simple attack that consists of buying tokens at price 1 and then splitting immediately after the creation process ends. In this case, the attacker would get more than 1Ξ for each Ξ invested if there are people buying Ð at more than 1Ξ/100Ð.
 
 To solve that, developers created the `extraBalance` account. This account stores the extra money that the DAO gets in the final phases above 1Ξ/100Ð.
 
@@ -66,7 +66,7 @@ In this case, all the DTH who split immediately after the Creation phase closes 
 
 The ether in the Extra Balance account can go to the main DAO when the DAO has spent as much ether as the Extra Balance account has. That happens by making a proposal to call the `payOut()` function of the Extra Balance account with the DAO itself as the beneficiary.
 
-### The rewardAccount ( 0xd2e16a20dd7b1ae54fb0312209784478d069c7b0 )
+### The rewardAccount (0xd2e16a20dd7b1ae54fb0312209784478d069c7b0)
 
 The DAO, like any other “for profit” organisation is created because there are people (DAO Token Holders) that expect that sooner or later will receive rewards from their investment into projects
 
@@ -80,7 +80,7 @@ The DAO will invest in some proposals. The fruit of those proposals should direc
 
 The Ether in this account belongs to anybody that has paid for the proposals in the first place. That is not only the current DAO token holders, but it is also the child DAOs that split out of the original DAO.
 
-So, the ether on this account is distributed according to the RewardTokens that correspong to the DAO and each direct child DAO.
+So, the ether on this account is distributed according to the RewardTokens that correspond to the DAO and each direct child DAO.
 
 When there is some Ether in this account, the DAO will need to approve a proposal to take all the Ether that belongs to it and transfer it to the main DAO account. It can also opt to transfer the Ether directly to the rewards account so that it can be claimed by the DAO Token holders.
 
@@ -151,7 +151,7 @@ The proposal approved is to send 30Ξ to company S to manufacture an ethereum la
 
 Ether Distribution:
 
-Method: [`executeProposal()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L5050
+Method: [`executeProposal()`](https://github.com/slockit/DAO/blob/v1.0/DAO.sol#L5050)
 
 ![](https://cdn-images-1.medium.com/max/800/1*iWyEPcrgbRT-UBzn6BiLVQ.png)
 
@@ -169,7 +169,7 @@ Method: [`retrieveDAOreward(false)`](https://github.com/slockit/DAO/blob/v1.0/DA
 
 ![](https://cdn-images-1.medium.com/max/800/1*4COwwGNN2JH-5wo0wdKvZg.png)
 
-### STEP 4: A proposal is approved to distribute 10Ξ to the TokenHoders 
+### STEP 4: A proposal is approved to distribute 10Ξ to the TokenHolders 
 
 Method: `executeProposal()`
 
